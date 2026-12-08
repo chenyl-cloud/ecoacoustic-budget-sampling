@@ -1,0 +1,3672 @@
+{
+  "source_doi": "10.5281/zenodo.7078499",
+  "bucket": "chirp-public-bucket",
+  "prefix": "soundscapes/hawaii/audio/",
+  "size": 5770895017,
+  "md5": "79cec7baf06770acf0ac0d519de070ca",
+  "provenance": [
+    {
+      "first_byte": 0,
+      "end_exclusive": 16777216,
+      "file_offset": 0,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 16777216,
+      "end_exclusive": 33554432,
+      "file_offset": 16777216,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 33554432,
+      "end_exclusive": 50331648,
+      "file_offset": 33554432,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 50331648,
+      "end_exclusive": 67108864,
+      "file_offset": 50331648,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 67108864,
+      "end_exclusive": 83886080,
+      "file_offset": 67108864,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 83886080,
+      "end_exclusive": 100663296,
+      "file_offset": 83886080,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 100663296,
+      "end_exclusive": 117440512,
+      "file_offset": 100663296,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 117440512,
+      "end_exclusive": 134217728,
+      "file_offset": 117440512,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 134217728,
+      "end_exclusive": 150994944,
+      "file_offset": 134217728,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 150994944,
+      "end_exclusive": 167772160,
+      "file_offset": 150994944,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 167772160,
+      "end_exclusive": 184549376,
+      "file_offset": 167772160,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 184549376,
+      "end_exclusive": 201326592,
+      "file_offset": 184549376,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 201326592,
+      "end_exclusive": 218103808,
+      "file_offset": 201326592,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 218103808,
+      "end_exclusive": 234881024,
+      "file_offset": 218103808,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 234881024,
+      "end_exclusive": 251658240,
+      "file_offset": 234881024,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 251658240,
+      "end_exclusive": 268435456,
+      "file_offset": 251658240,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 268435456,
+      "end_exclusive": 285212672,
+      "file_offset": 268435456,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 285212672,
+      "end_exclusive": 301989888,
+      "file_offset": 285212672,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 301989888,
+      "end_exclusive": 318767104,
+      "file_offset": 301989888,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 318767104,
+      "end_exclusive": 335544320,
+      "file_offset": 318767104,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 335544320,
+      "end_exclusive": 352321536,
+      "file_offset": 335544320,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 352321536,
+      "end_exclusive": 369098752,
+      "file_offset": 352321536,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 369098752,
+      "end_exclusive": 385875968,
+      "file_offset": 369098752,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 385875968,
+      "end_exclusive": 402653184,
+      "file_offset": 385875968,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 402653184,
+      "end_exclusive": 419430400,
+      "file_offset": 402653184,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 419430400,
+      "end_exclusive": 436207616,
+      "file_offset": 419430400,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 436207616,
+      "end_exclusive": 452984832,
+      "file_offset": 436207616,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 452984832,
+      "end_exclusive": 469762048,
+      "file_offset": 452984832,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 469762048,
+      "end_exclusive": 486539264,
+      "file_offset": 469762048,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 486539264,
+      "end_exclusive": 503316480,
+      "file_offset": 486539264,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 503316480,
+      "end_exclusive": 520093696,
+      "file_offset": 503316480,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 520093696,
+      "end_exclusive": 536870912,
+      "file_offset": 520093696,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 536870912,
+      "end_exclusive": 553648128,
+      "file_offset": 536870912,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 553648128,
+      "end_exclusive": 570425344,
+      "file_offset": 553648128,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 570425344,
+      "end_exclusive": 587202560,
+      "file_offset": 570425344,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 587202560,
+      "end_exclusive": 603979776,
+      "file_offset": 587202560,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 603979776,
+      "end_exclusive": 620756992,
+      "file_offset": 603979776,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 620756992,
+      "end_exclusive": 637534208,
+      "file_offset": 620756992,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 637534208,
+      "end_exclusive": 654311424,
+      "file_offset": 637534208,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 654311424,
+      "end_exclusive": 671088640,
+      "file_offset": 654311424,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 671088640,
+      "end_exclusive": 687865856,
+      "file_offset": 671088640,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 687865856,
+      "end_exclusive": 704643072,
+      "file_offset": 687865856,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 704643072,
+      "end_exclusive": 721420288,
+      "file_offset": 704643072,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 721420288,
+      "end_exclusive": 738197504,
+      "file_offset": 721420288,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 738197504,
+      "end_exclusive": 754974720,
+      "file_offset": 738197504,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 754974720,
+      "end_exclusive": 771751936,
+      "file_offset": 754974720,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 771751936,
+      "end_exclusive": 788529152,
+      "file_offset": 771751936,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 788529152,
+      "end_exclusive": 805306368,
+      "file_offset": 788529152,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 805306368,
+      "end_exclusive": 822083584,
+      "file_offset": 805306368,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 822083584,
+      "end_exclusive": 838860800,
+      "file_offset": 822083584,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 838860800,
+      "end_exclusive": 855638016,
+      "file_offset": 838860800,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 855638016,
+      "end_exclusive": 872415232,
+      "file_offset": 855638016,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 872415232,
+      "end_exclusive": 889192448,
+      "file_offset": 872415232,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 889192448,
+      "end_exclusive": 905969664,
+      "file_offset": 889192448,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 905969664,
+      "end_exclusive": 922746880,
+      "file_offset": 905969664,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 922746880,
+      "end_exclusive": 939524096,
+      "file_offset": 922746880,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 939524096,
+      "end_exclusive": 956301312,
+      "file_offset": 939524096,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 956301312,
+      "end_exclusive": 973078528,
+      "file_offset": 956301312,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 973078528,
+      "end_exclusive": 989855744,
+      "file_offset": 973078528,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 989855744,
+      "end_exclusive": 1006632960,
+      "file_offset": 989855744,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1006632960,
+      "end_exclusive": 1023410176,
+      "file_offset": 1006632960,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1023410176,
+      "end_exclusive": 1040187392,
+      "file_offset": 1023410176,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1040187392,
+      "end_exclusive": 1056964608,
+      "file_offset": 1040187392,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1056964608,
+      "end_exclusive": 1073741824,
+      "file_offset": 1056964608,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1073741824,
+      "end_exclusive": 1090519040,
+      "file_offset": 1073741824,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1090519040,
+      "end_exclusive": 1107296256,
+      "file_offset": 1090519040,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1107296256,
+      "end_exclusive": 1124073472,
+      "file_offset": 1107296256,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1124073472,
+      "end_exclusive": 1140850688,
+      "file_offset": 1124073472,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1140850688,
+      "end_exclusive": 1157627904,
+      "file_offset": 1140850688,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1157627904,
+      "end_exclusive": 1174405120,
+      "file_offset": 1157627904,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1174405120,
+      "end_exclusive": 1191182336,
+      "file_offset": 1174405120,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1191182336,
+      "end_exclusive": 1207959552,
+      "file_offset": 1191182336,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1207959552,
+      "end_exclusive": 1224736768,
+      "file_offset": 1207959552,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1224736768,
+      "end_exclusive": 1241513984,
+      "file_offset": 1224736768,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1241513984,
+      "end_exclusive": 1258291200,
+      "file_offset": 1241513984,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1258291200,
+      "end_exclusive": 1275068416,
+      "file_offset": 1258291200,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1275068416,
+      "end_exclusive": 1291845632,
+      "file_offset": 1275068416,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1291845632,
+      "end_exclusive": 1308622848,
+      "file_offset": 1291845632,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1308622848,
+      "end_exclusive": 1325400064,
+      "file_offset": 1308622848,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1325400064,
+      "end_exclusive": 1342177280,
+      "file_offset": 1325400064,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1342177280,
+      "end_exclusive": 1358954496,
+      "file_offset": 1342177280,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1358954496,
+      "end_exclusive": 1375731712,
+      "file_offset": 1358954496,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1375731712,
+      "end_exclusive": 1392508928,
+      "file_offset": 1375731712,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1392508928,
+      "end_exclusive": 1409286144,
+      "file_offset": 1392508928,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1409286144,
+      "end_exclusive": 1426063360,
+      "file_offset": 1409286144,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1426063360,
+      "end_exclusive": 1442840576,
+      "file_offset": 1426063360,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1442840576,
+      "end_exclusive": 1459617792,
+      "file_offset": 1442840576,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1459617792,
+      "end_exclusive": 1476395008,
+      "file_offset": 1459617792,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1476395008,
+      "end_exclusive": 1493172224,
+      "file_offset": 1476395008,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1493172224,
+      "end_exclusive": 1509949440,
+      "file_offset": 1493172224,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1509949440,
+      "end_exclusive": 1526726656,
+      "file_offset": 1509949440,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1526726656,
+      "end_exclusive": 1543503872,
+      "file_offset": 1526726656,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1543503872,
+      "end_exclusive": 1560281088,
+      "file_offset": 1543503872,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1560281088,
+      "end_exclusive": 1577058304,
+      "file_offset": 1560281088,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1577058304,
+      "end_exclusive": 1593835520,
+      "file_offset": 1577058304,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1593835520,
+      "end_exclusive": 1610612736,
+      "file_offset": 1593835520,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1610612736,
+      "end_exclusive": 1627389952,
+      "file_offset": 1610612736,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1627389952,
+      "end_exclusive": 1644167168,
+      "file_offset": 1627389952,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1644167168,
+      "end_exclusive": 1660944384,
+      "file_offset": 1644167168,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1660944384,
+      "end_exclusive": 1677721600,
+      "file_offset": 1660944384,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1677721600,
+      "end_exclusive": 1694498816,
+      "file_offset": 1677721600,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1694498816,
+      "end_exclusive": 1711276032,
+      "file_offset": 1694498816,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1711276032,
+      "end_exclusive": 1728053248,
+      "file_offset": 1711276032,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1728053248,
+      "end_exclusive": 1744830464,
+      "file_offset": 1728053248,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1744830464,
+      "end_exclusive": 1761607680,
+      "file_offset": 1744830464,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1761607680,
+      "end_exclusive": 1778384896,
+      "file_offset": 1761607680,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1778384896,
+      "end_exclusive": 1795162112,
+      "file_offset": 1778384896,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1795162112,
+      "end_exclusive": 1811939328,
+      "file_offset": 1795162112,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1811939328,
+      "end_exclusive": 1828716544,
+      "file_offset": 1811939328,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1828716544,
+      "end_exclusive": 1845493760,
+      "file_offset": 1828716544,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1845493760,
+      "end_exclusive": 1862270976,
+      "file_offset": 1845493760,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1862270976,
+      "end_exclusive": 1879048192,
+      "file_offset": 1862270976,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1879048192,
+      "end_exclusive": 1895825408,
+      "file_offset": 1879048192,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1895825408,
+      "end_exclusive": 1912602624,
+      "file_offset": 1895825408,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1912602624,
+      "end_exclusive": 1929379840,
+      "file_offset": 1912602624,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1929379840,
+      "end_exclusive": 1946157056,
+      "file_offset": 1929379840,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1946157056,
+      "end_exclusive": 1962934272,
+      "file_offset": 1946157056,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1962934272,
+      "end_exclusive": 1979711488,
+      "file_offset": 1962934272,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1979711488,
+      "end_exclusive": 1996488704,
+      "file_offset": 1979711488,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 1996488704,
+      "end_exclusive": 2013265920,
+      "file_offset": 1996488704,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2013265920,
+      "end_exclusive": 2030043136,
+      "file_offset": 2013265920,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2030043136,
+      "end_exclusive": 2046820352,
+      "file_offset": 2030043136,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2046820352,
+      "end_exclusive": 2063597568,
+      "file_offset": 2046820352,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2063597568,
+      "end_exclusive": 2080374784,
+      "file_offset": 2063597568,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2080374784,
+      "end_exclusive": 2097152000,
+      "file_offset": 2080374784,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2097152000,
+      "end_exclusive": 2113929216,
+      "file_offset": 2097152000,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2113929216,
+      "end_exclusive": 2130706432,
+      "file_offset": 2113929216,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2130706432,
+      "end_exclusive": 2147483648,
+      "file_offset": 2130706432,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2147483648,
+      "end_exclusive": 2164260864,
+      "file_offset": 2147483648,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2164260864,
+      "end_exclusive": 2181038080,
+      "file_offset": 2164260864,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2181038080,
+      "end_exclusive": 2197815296,
+      "file_offset": 2181038080,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2197815296,
+      "end_exclusive": 2214592512,
+      "file_offset": 2197815296,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2214592512,
+      "end_exclusive": 2231369728,
+      "file_offset": 2214592512,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2231369728,
+      "end_exclusive": 2248146944,
+      "file_offset": 2231369728,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2248146944,
+      "end_exclusive": 2264924160,
+      "file_offset": 2248146944,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2264924160,
+      "end_exclusive": 2281701376,
+      "file_offset": 2264924160,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2281701376,
+      "end_exclusive": 2298478592,
+      "file_offset": 2281701376,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2298478592,
+      "end_exclusive": 2315255808,
+      "file_offset": 2298478592,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2315255808,
+      "end_exclusive": 2332033024,
+      "file_offset": 2315255808,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2332033024,
+      "end_exclusive": 2348810240,
+      "file_offset": 2332033024,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2348810240,
+      "end_exclusive": 2365587456,
+      "file_offset": 2348810240,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2365587456,
+      "end_exclusive": 2382364672,
+      "file_offset": 2365587456,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2382364672,
+      "end_exclusive": 2399141888,
+      "file_offset": 2382364672,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2399141888,
+      "end_exclusive": 2415919104,
+      "file_offset": 2399141888,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2415919104,
+      "end_exclusive": 2432696320,
+      "file_offset": 2415919104,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2432696320,
+      "end_exclusive": 2449473536,
+      "file_offset": 2432696320,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2449473536,
+      "end_exclusive": 2466250752,
+      "file_offset": 2449473536,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2466250752,
+      "end_exclusive": 2483027968,
+      "file_offset": 2466250752,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2483027968,
+      "end_exclusive": 2499805184,
+      "file_offset": 2483027968,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2499805184,
+      "end_exclusive": 2516582400,
+      "file_offset": 2499805184,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2516582400,
+      "end_exclusive": 2533359616,
+      "file_offset": 2516582400,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2533359616,
+      "end_exclusive": 2550136832,
+      "file_offset": 2533359616,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2550136832,
+      "end_exclusive": 2566914048,
+      "file_offset": 2550136832,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2566914048,
+      "end_exclusive": 2583691264,
+      "file_offset": 2566914048,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2583691264,
+      "end_exclusive": 2600468480,
+      "file_offset": 2583691264,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2600468480,
+      "end_exclusive": 2617245696,
+      "file_offset": 2600468480,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2617245696,
+      "end_exclusive": 2634022912,
+      "file_offset": 2617245696,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2634022912,
+      "end_exclusive": 2650800128,
+      "file_offset": 2634022912,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2650800128,
+      "end_exclusive": 2667577344,
+      "file_offset": 2650800128,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2667577344,
+      "end_exclusive": 2684354560,
+      "file_offset": 2667577344,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2684354560,
+      "end_exclusive": 2701131776,
+      "file_offset": 2684354560,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2701131776,
+      "end_exclusive": 2717908992,
+      "file_offset": 2701131776,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2717908992,
+      "end_exclusive": 2734686208,
+      "file_offset": 2717908992,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2734686208,
+      "end_exclusive": 2751463424,
+      "file_offset": 2734686208,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2751463424,
+      "end_exclusive": 2768240640,
+      "file_offset": 2751463424,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2768240640,
+      "end_exclusive": 2785017856,
+      "file_offset": 2768240640,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2785017856,
+      "end_exclusive": 2801795072,
+      "file_offset": 2785017856,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2801795072,
+      "end_exclusive": 2818572288,
+      "file_offset": 2801795072,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2818572288,
+      "end_exclusive": 2835349504,
+      "file_offset": 2818572288,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2835349504,
+      "end_exclusive": 2852126720,
+      "file_offset": 2835349504,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2852126720,
+      "end_exclusive": 2868903936,
+      "file_offset": 2852126720,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2868903936,
+      "end_exclusive": 2885681152,
+      "file_offset": 2868903936,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2885681152,
+      "end_exclusive": 2902458368,
+      "file_offset": 2885681152,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2902458368,
+      "end_exclusive": 2919235584,
+      "file_offset": 2902458368,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2919235584,
+      "end_exclusive": 2936012800,
+      "file_offset": 2919235584,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2936012800,
+      "end_exclusive": 2952790016,
+      "file_offset": 2936012800,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2952790016,
+      "end_exclusive": 2969567232,
+      "file_offset": 2952790016,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2969567232,
+      "end_exclusive": 2986344448,
+      "file_offset": 2969567232,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 2986344448,
+      "end_exclusive": 3003121664,
+      "file_offset": 2986344448,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3003121664,
+      "end_exclusive": 3019898880,
+      "file_offset": 3003121664,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3019898880,
+      "end_exclusive": 3036676096,
+      "file_offset": 3019898880,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3036676096,
+      "end_exclusive": 3053453312,
+      "file_offset": 3036676096,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3053453312,
+      "end_exclusive": 3070230528,
+      "file_offset": 3053453312,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3070230528,
+      "end_exclusive": 3087007744,
+      "file_offset": 3070230528,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3087007744,
+      "end_exclusive": 3103784960,
+      "file_offset": 3087007744,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3103784960,
+      "end_exclusive": 3120562176,
+      "file_offset": 3103784960,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3120562176,
+      "end_exclusive": 3137339392,
+      "file_offset": 3120562176,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3137339392,
+      "end_exclusive": 3154116608,
+      "file_offset": 3137339392,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3154116608,
+      "end_exclusive": 3170893824,
+      "file_offset": 3154116608,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3170893824,
+      "end_exclusive": 3187671040,
+      "file_offset": 3170893824,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3187671040,
+      "end_exclusive": 3204448256,
+      "file_offset": 3187671040,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3204448256,
+      "end_exclusive": 3221225472,
+      "file_offset": 3204448256,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3221225472,
+      "end_exclusive": 3238002688,
+      "file_offset": 3221225472,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3238002688,
+      "end_exclusive": 3254779904,
+      "file_offset": 3238002688,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3254779904,
+      "end_exclusive": 3271557120,
+      "file_offset": 3254779904,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3271557120,
+      "end_exclusive": 3288334336,
+      "file_offset": 3271557120,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3288334336,
+      "end_exclusive": 3305111552,
+      "file_offset": 3288334336,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3305111552,
+      "end_exclusive": 3321888768,
+      "file_offset": 3305111552,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3321888768,
+      "end_exclusive": 3338665984,
+      "file_offset": 3321888768,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3338665984,
+      "end_exclusive": 3355443200,
+      "file_offset": 3338665984,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3355443200,
+      "end_exclusive": 3372220416,
+      "file_offset": 3355443200,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3372220416,
+      "end_exclusive": 3388997632,
+      "file_offset": 3372220416,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3388997632,
+      "end_exclusive": 3405774848,
+      "file_offset": 3388997632,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3405774848,
+      "end_exclusive": 3422552064,
+      "file_offset": 3405774848,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3422552064,
+      "end_exclusive": 3439329280,
+      "file_offset": 3422552064,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3439329280,
+      "end_exclusive": 3456106496,
+      "file_offset": 3439329280,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3456106496,
+      "end_exclusive": 3472883712,
+      "file_offset": 3456106496,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3472883712,
+      "end_exclusive": 3489660928,
+      "file_offset": 3472883712,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3489660928,
+      "end_exclusive": 3506438144,
+      "file_offset": 3489660928,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3506438144,
+      "end_exclusive": 3523215360,
+      "file_offset": 3506438144,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3523215360,
+      "end_exclusive": 3539992576,
+      "file_offset": 3523215360,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3539992576,
+      "end_exclusive": 3556769792,
+      "file_offset": 3539992576,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3556769792,
+      "end_exclusive": 3573547008,
+      "file_offset": 3556769792,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3573547008,
+      "end_exclusive": 3590324224,
+      "file_offset": 3573547008,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3590324224,
+      "end_exclusive": 3607101440,
+      "file_offset": 3590324224,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3607101440,
+      "end_exclusive": 3623878656,
+      "file_offset": 3607101440,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3623878656,
+      "end_exclusive": 3640655872,
+      "file_offset": 3623878656,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3640655872,
+      "end_exclusive": 3657433088,
+      "file_offset": 3640655872,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3657433088,
+      "end_exclusive": 3674210304,
+      "file_offset": 3657433088,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3674210304,
+      "end_exclusive": 3690987520,
+      "file_offset": 3674210304,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3690987520,
+      "end_exclusive": 3707764736,
+      "file_offset": 3690987520,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3707764736,
+      "end_exclusive": 3724541952,
+      "file_offset": 3707764736,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3724541952,
+      "end_exclusive": 3741319168,
+      "file_offset": 3724541952,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3741319168,
+      "end_exclusive": 3758096384,
+      "file_offset": 3741319168,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3758096384,
+      "end_exclusive": 3774873600,
+      "file_offset": 3758096384,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3774873600,
+      "end_exclusive": 3791650816,
+      "file_offset": 3774873600,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3791650816,
+      "end_exclusive": 3808428032,
+      "file_offset": 3791650816,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3808428032,
+      "end_exclusive": 3825205248,
+      "file_offset": 3808428032,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3825205248,
+      "end_exclusive": 3841982464,
+      "file_offset": 3825205248,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3841982464,
+      "end_exclusive": 3858759680,
+      "file_offset": 3841982464,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3858759680,
+      "end_exclusive": 3875536896,
+      "file_offset": 3858759680,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3875536896,
+      "end_exclusive": 3892314112,
+      "file_offset": 3875536896,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3892314112,
+      "end_exclusive": 3909091328,
+      "file_offset": 3892314112,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3909091328,
+      "end_exclusive": 3925868544,
+      "file_offset": 3909091328,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3925868544,
+      "end_exclusive": 3942645760,
+      "file_offset": 3925868544,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3942645760,
+      "end_exclusive": 3959422976,
+      "file_offset": 3942645760,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3959422976,
+      "end_exclusive": 3976200192,
+      "file_offset": 3959422976,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3976200192,
+      "end_exclusive": 3992977408,
+      "file_offset": 3976200192,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 3992977408,
+      "end_exclusive": 4009754624,
+      "file_offset": 3992977408,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4009754624,
+      "end_exclusive": 4026531840,
+      "file_offset": 4009754624,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4026531840,
+      "end_exclusive": 4043309056,
+      "file_offset": 4026531840,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4043309056,
+      "end_exclusive": 4060086272,
+      "file_offset": 4043309056,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4060086272,
+      "end_exclusive": 4076863488,
+      "file_offset": 4060086272,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4076863488,
+      "end_exclusive": 4093640704,
+      "file_offset": 4076863488,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4093640704,
+      "end_exclusive": 4110417920,
+      "file_offset": 4093640704,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4110417920,
+      "end_exclusive": 4127195136,
+      "file_offset": 4110417920,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4127195136,
+      "end_exclusive": 4143972352,
+      "file_offset": 4127195136,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4143972352,
+      "end_exclusive": 4160749568,
+      "file_offset": 4143972352,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4160749568,
+      "end_exclusive": 4177526784,
+      "file_offset": 4160749568,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4177526784,
+      "end_exclusive": 4194304000,
+      "file_offset": 4177526784,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4194304000,
+      "end_exclusive": 4211081216,
+      "file_offset": 4194304000,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4211081216,
+      "end_exclusive": 4227858432,
+      "file_offset": 4211081216,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4227858432,
+      "end_exclusive": 4244635648,
+      "file_offset": 4227858432,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4244635648,
+      "end_exclusive": 4261412864,
+      "file_offset": 4244635648,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4261412864,
+      "end_exclusive": 4278190080,
+      "file_offset": 4261412864,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4278190080,
+      "end_exclusive": 4294967296,
+      "file_offset": 4278190080,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4294967296,
+      "end_exclusive": 4311744512,
+      "file_offset": 4294967296,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4311744512,
+      "end_exclusive": 4328521728,
+      "file_offset": 4311744512,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4328521728,
+      "end_exclusive": 4345298944,
+      "file_offset": 4328521728,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4345298944,
+      "end_exclusive": 4362076160,
+      "file_offset": 4345298944,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4362076160,
+      "end_exclusive": 4378853376,
+      "file_offset": 4362076160,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4378853376,
+      "end_exclusive": 4395630592,
+      "file_offset": 4378853376,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4395630592,
+      "end_exclusive": 4412407808,
+      "file_offset": 4395630592,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4412407808,
+      "end_exclusive": 4429185024,
+      "file_offset": 4412407808,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4429185024,
+      "end_exclusive": 4445962240,
+      "file_offset": 4429185024,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4445962240,
+      "end_exclusive": 4462739456,
+      "file_offset": 4445962240,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4462739456,
+      "end_exclusive": 4479516672,
+      "file_offset": 4462739456,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4479516672,
+      "end_exclusive": 4496293888,
+      "file_offset": 4479516672,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4496293888,
+      "end_exclusive": 4513071104,
+      "file_offset": 4496293888,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4513071104,
+      "end_exclusive": 4529848320,
+      "file_offset": 4513071104,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4529848320,
+      "end_exclusive": 4546625536,
+      "file_offset": 4529848320,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4546625536,
+      "end_exclusive": 4563402752,
+      "file_offset": 4546625536,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4563402752,
+      "end_exclusive": 4580179968,
+      "file_offset": 4563402752,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4580179968,
+      "end_exclusive": 4596957184,
+      "file_offset": 4580179968,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4596957184,
+      "end_exclusive": 4613734400,
+      "file_offset": 4596957184,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4613734400,
+      "end_exclusive": 4630511616,
+      "file_offset": 4613734400,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4630511616,
+      "end_exclusive": 4647288832,
+      "file_offset": 4630511616,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4647288832,
+      "end_exclusive": 4664066048,
+      "file_offset": 4647288832,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4664066048,
+      "end_exclusive": 4672210761,
+      "file_offset": 1175057,
+      "source": {
+        "member": "UHH_532_S02_20210327_172000.flac",
+        "offset": 4662890991,
+        "end": 4672210761,
+        "sha256": "a240fb2ad2719ef67f71344793a33bafe14796b0ade8845d7b88fb3683d06292",
+        "raw_md5": "dda8cc2a3a5a73639774f8088035ef67",
+        "zenodo_crc32": "5d30e15e",
+        "compressed_bytes": 9319680,
+        "local_header_sha256": "1aecae8ec8edbb4a704c405da2c9b5f12cfabd36caa27e6b4590ea4a0f5000d7",
+        "verified_overlap_bytes": 9319770,
+        "uncompressed_bytes": 9318267,
+        "raw_sha256": "d2df6dec6f29361400286cbcceed8a07ba1db9a56709f960b1940a8c6e48b395",
+        "gcs_generation": "1686259677683753",
+        "download_s": 83.75,
+        "elapsed_s": 88.33
+      }
+    },
+    {
+      "first_byte": 4672210761,
+      "end_exclusive": 4680843264,
+      "file_offset": 4672210761,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4680843264,
+      "end_exclusive": 4681402024,
+      "file_offset": 8632503,
+      "source": {
+        "member": "UHH_533_S02_20210327_174000.flac",
+        "offset": 4672210761,
+        "end": 4681402024,
+        "sha256": "2317c71efb5d2bf7fec9a11d5596925f81cfa500b0378c57260c716a7a8ef78a",
+        "raw_md5": "ebba6641ec0797c7cf51d10d4ffc0645",
+        "zenodo_crc32": "0c2a71fa",
+        "compressed_bytes": 9191173,
+        "local_header_sha256": "ddc9bd445f768322b488ca4714a23ba04fedcab55558903ebff308bbeaee487f",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9189789,
+        "raw_sha256": "fc2b0200b2a0ee2337c0dcf64fc049a08c6b9bc1993bdd03f707ae0a3c5ba9db",
+        "gcs_generation": "1686259677536285",
+        "download_s": 43.2,
+        "elapsed_s": 44.77
+      }
+    },
+    {
+      "first_byte": 4681402024,
+      "end_exclusive": 4697620480,
+      "file_offset": 4681402024,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4697620480,
+      "end_exclusive": 4699612205,
+      "file_offset": 7855533,
+      "source": {
+        "member": "UHH_535_S02_20210328_060000.flac",
+        "offset": 4689764947,
+        "end": 4699612205,
+        "sha256": "0c353be6cb6ca83923f308252e2e9c8f70d856dcc608c853df50f6f369e9f23d",
+        "raw_md5": "1810a6c8c54314f95c910ac31cf8932e",
+        "zenodo_crc32": "2ce958e0",
+        "compressed_bytes": 9847168,
+        "local_header_sha256": "66c28b9380c7fbff84aa94ce98f48fa3226e893f48770861b9f6de19e7c033be",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9845663,
+        "raw_sha256": "39ecf877cf4b2baaaf26f672246eec4cb83bb6d2a97b823b21a465057b4c2043",
+        "gcs_generation": "1686259679264356",
+        "download_s": 35.19,
+        "elapsed_s": 36.64
+      }
+    },
+    {
+      "first_byte": 4699612205,
+      "end_exclusive": 4714397696,
+      "file_offset": 4699612205,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4714397696,
+      "end_exclusive": 4717715772,
+      "file_offset": 5232167,
+      "source": {
+        "member": "UHH_537_S02_20210328_062000.flac",
+        "offset": 4709165529,
+        "end": 4717715772,
+        "sha256": "99e27045625012a92f7d778ed760e55426b62e0944c129e9c681a5e0d369b47f",
+        "raw_md5": "7dc6270b7c40516ab23252817f32b1e7",
+        "zenodo_crc32": "0166fdc2",
+        "compressed_bytes": 8550153,
+        "local_header_sha256": "ce18f613109d58711190cdf1e733946ebf6b0735089e544a76535aca4936756e",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8549128,
+        "raw_sha256": "00faffb332fd6c0936cdb72114a4ea698b82e9a5ae81aff7d33ecde6361987e3",
+        "gcs_generation": "1686259678989224",
+        "download_s": 21.11,
+        "elapsed_s": 22.69
+      }
+    },
+    {
+      "first_byte": 4717715772,
+      "end_exclusive": 4731174912,
+      "file_offset": 4717715772,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4731174912,
+      "end_exclusive": 4735286349,
+      "file_offset": 4572082,
+      "source": {
+        "member": "UHH_539_S02_20210328_064000.flac",
+        "offset": 4726602830,
+        "end": 4735286349,
+        "sha256": "78e2d173e1725482d679a9c7b11566965b7e50485fd2d89c2dd9d9db9df96c11",
+        "raw_md5": "009dcc0d133f55a7772d5e5c94b449e7",
+        "zenodo_crc32": "c1b1208b",
+        "compressed_bytes": 8683429,
+        "local_header_sha256": "d607216a1197362d14ce96cd680db630b83be662f70454ae0e8c9cba2b7def68",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8682403,
+        "raw_sha256": "2d9cd192d7dcbc85139ef562c7b64beae4b546c3efae43bd70b225c481b3f63e",
+        "gcs_generation": "1686259681716219",
+        "download_s": 63.81,
+        "elapsed_s": 65.36
+      }
+    },
+    {
+      "first_byte": 4735286349,
+      "end_exclusive": 4747952128,
+      "file_offset": 4735286349,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4747952128,
+      "end_exclusive": 4752632885,
+      "file_offset": 3960245,
+      "source": {
+        "member": "UHH_541_S02_20210328_070000.flac",
+        "offset": 4743991883,
+        "end": 4752632885,
+        "sha256": "b8cd9fbc525db71dbf05aa541cbdd8646c5614870263c426bc85a53259ae3edb",
+        "raw_md5": "fdfefe718e506d6103cf3b35cfe33f73",
+        "zenodo_crc32": "b33fa5ff",
+        "compressed_bytes": 8640912,
+        "local_header_sha256": "e94fa79ecfd218003fde35a710a9ae3fb99fe5d493464c121c5cd7670f5ecff4",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8639827,
+        "raw_sha256": "e2f9b0a0acea694b9009ea340a7b2e8c4a00bed94f98cb788e0621b10642a1e5",
+        "gcs_generation": "1686259679704928",
+        "download_s": 48.27,
+        "elapsed_s": 49.78
+      }
+    },
+    {
+      "first_byte": 4752632885,
+      "end_exclusive": 4764729344,
+      "file_offset": 4752632885,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4764729344,
+      "end_exclusive": 4770712551,
+      "file_offset": 3385977,
+      "source": {
+        "member": "UHH_543_S02_20210328_072000.flac",
+        "offset": 4761343367,
+        "end": 4770712551,
+        "sha256": "083b80e6384b83b30ebdfb8502d37b0ffa032af862bd4fda3f362435a34fdf60",
+        "raw_md5": "23dbbd9f71c54c8ca176a5f639374563",
+        "zenodo_crc32": "e282e8e0",
+        "compressed_bytes": 9369094,
+        "local_header_sha256": "67cefdbf02efe67f0c4a8f6fc273a70fc273c2ff98ce5f756cc53d7b665a5efe",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9367667,
+        "raw_sha256": "64203c3d55611c59f54fab6ef788de0f40cef9d0c646d6eaab47513dbeb8a8e0",
+        "gcs_generation": "1686259678518550",
+        "download_s": 58.36,
+        "elapsed_s": 59.68
+      }
+    },
+    {
+      "first_byte": 4770712551,
+      "end_exclusive": 4781506560,
+      "file_offset": 4770712551,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4781506560,
+      "end_exclusive": 4790575562,
+      "file_offset": 826602,
+      "source": {
+        "member": "UHH_545_S02_20210328_080000.flac",
+        "offset": 4780679958,
+        "end": 4790575562,
+        "sha256": "8e217e83a57d74f1a1b491dd4bb14e1766f865190db167fe1cb3fa4338f57157",
+        "raw_md5": "3783c55593d6409c586234b0ca1f067c",
+        "zenodo_crc32": "9971292e",
+        "compressed_bytes": 9895514,
+        "local_header_sha256": "e0a45da48581ce374b8945585708f5391a5ff3210b6789b44f95a995cf577cff",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9894004,
+        "raw_sha256": "7ff51a39b07fa72f2f62dc1f7401d652ca1f343c02c1bf8a4a493008d7fe5379",
+        "gcs_generation": "1686259676973389",
+        "download_s": 79.2,
+        "elapsed_s": 82.57
+      }
+    },
+    {
+      "first_byte": 4790575562,
+      "end_exclusive": 4798283776,
+      "file_offset": 4790575562,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4798283776,
+      "end_exclusive": 4801006008,
+      "file_offset": 7708214,
+      "source": {
+        "member": "UHH_546_S02_20210328_084000.flac",
+        "offset": 4790575562,
+        "end": 4801006008,
+        "sha256": "f298fc256390cfe5de705be93cc97e2cf33a88699a654e8caaba6b2ec3bd18b8",
+        "raw_md5": "4eda3b9323c3551646accc9eaf179c2d",
+        "zenodo_crc32": "7490006b",
+        "compressed_bytes": 10430356,
+        "local_header_sha256": "8391f306546c43a2c5609cf5a311f44242d15851bba6f5f5ddb47d11c516b448",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10428766,
+        "raw_sha256": "8b0f8883ef3be3e8647a89fd27569f076b9224716f963dc159ed4847acc329b3",
+        "gcs_generation": "1686259678192018",
+        "download_s": 53.76,
+        "elapsed_s": 58.42
+      }
+    },
+    {
+      "first_byte": 4801006008,
+      "end_exclusive": 4815060992,
+      "file_offset": 4801006008,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4815060992,
+      "end_exclusive": 4823327640,
+      "file_offset": 3104571,
+      "source": {
+        "member": "UHH_548_S02_20210328_092000.flac",
+        "offset": 4811956421,
+        "end": 4823327640,
+        "sha256": "9b53db3c4d624c23dae571c11d3bbcf26447767b5ef947cf2360e7c51ab461fc",
+        "raw_md5": "e5cd611c24f743203be0486e54a20908",
+        "zenodo_crc32": "e09b1185",
+        "compressed_bytes": 11371129,
+        "local_header_sha256": "058f4d70b7e95f9f040f970b4e4839d44a8d00e6e604d487dd50dd27ab85f837",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11369394,
+        "raw_sha256": "ee565dd2bd97ef820e6f205d1006408954ccdc4b1d6313b6784ef41e0ce07298",
+        "gcs_generation": "1686259679100145",
+        "download_s": 43.45,
+        "elapsed_s": 49.28
+      }
+    },
+    {
+      "first_byte": 4823327640,
+      "end_exclusive": 4831838208,
+      "file_offset": 4823327640,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4831838208,
+      "end_exclusive": 4834900383,
+      "file_offset": 8510568,
+      "source": {
+        "member": "UHH_549_S02_20210328_094000.flac",
+        "offset": 4823327640,
+        "end": 4834900383,
+        "sha256": "2d5b18f13bf0b8ec19487f39c2e32ad8f1cf786f423879cb959889adbe5fc344",
+        "raw_md5": "0395a4ee66f79620e5798f1615c8322b",
+        "zenodo_crc32": "fa45d3ce",
+        "compressed_bytes": 11572653,
+        "local_header_sha256": "779a56e4b7107be139990dabb761d184dc53e66c433507ea54b54caaf4ee9acb",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11570888,
+        "raw_sha256": "a4e75e65bf92036b8070539058471c37601effb79c4ba56d5bb1ec5d955ce4e2",
+        "gcs_generation": "1686259678617499",
+        "download_s": 67.48,
+        "elapsed_s": 72.39
+      }
+    },
+    {
+      "first_byte": 4834900383,
+      "end_exclusive": 4848615424,
+      "file_offset": 4834900383,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4848615424,
+      "end_exclusive": 4858608672,
+      "file_offset": 2020461,
+      "source": {
+        "member": "UHH_551_S02_20210328_102000.flac",
+        "offset": 4846594963,
+        "end": 4858608672,
+        "sha256": "2ba2d37eb63dc7cccff44e0db9e6a9d897184f334cae826f65ae6ec552fe2a77",
+        "raw_md5": "f05475a258dccec7af00b8b0f0583d6f",
+        "zenodo_crc32": "5cd81f50",
+        "compressed_bytes": 12013619,
+        "local_header_sha256": "960a64727aafc1c04275d7fa390d4ea60c60f42524529a09c915b6ef29a66551",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 12011875,
+        "raw_sha256": "c57f469ee2a41a98077f10aeddb078cce99e6272d11020d68cfc01d4b72edda1",
+        "gcs_generation": "1686259678763089",
+        "download_s": 76.14,
+        "elapsed_s": 86.9
+      }
+    },
+    {
+      "first_byte": 4858608672,
+      "end_exclusive": 4865392640,
+      "file_offset": 4858608672,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4865392640,
+      "end_exclusive": 4869660768,
+      "file_offset": 6783968,
+      "source": {
+        "member": "UHH_552_S02_20210328_122000.flac",
+        "offset": 4858608672,
+        "end": 4869660768,
+        "sha256": "63542f4cf94d75e2b29839bd6faa5b47ee0de5cc87a0b0ebef71077f64427b2d",
+        "raw_md5": "256a522e08bfb6cd9462f2c89bce246b",
+        "zenodo_crc32": "c81c2762",
+        "compressed_bytes": 11052006,
+        "local_header_sha256": "6e14e920c0c42c6afe7e6b1e53444b9276ba402d9f0e54c8cbbdaf312932fadd",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11050321,
+        "raw_sha256": "5dad87da751cb10063bbadcd98eb73eb49b8c86caf353c6d44295bb8380eff56",
+        "gcs_generation": "1686259680212900",
+        "download_s": 70.02,
+        "elapsed_s": 79.9
+      }
+    },
+    {
+      "first_byte": 4869660768,
+      "end_exclusive": 4882169856,
+      "file_offset": 4869660768,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4882169856,
+      "end_exclusive": 4891855057,
+      "file_offset": 1337882,
+      "source": {
+        "member": "UHH_554_S02_20210328_130000.flac",
+        "offset": 4880831974,
+        "end": 4891855057,
+        "sha256": "9cff4f7c1b4c78665c8ab2c50f69400dba67f8a211174cbcc31c91be15d38ae5",
+        "raw_md5": "6a934112b690601ff47f853a2c169770",
+        "zenodo_crc32": "f6bc181c",
+        "compressed_bytes": 11022993,
+        "local_header_sha256": "5afd5eb340d51d4241fa8048d5771f9d3356ba3c10762c2e61960cf653a50726",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11021313,
+        "raw_sha256": "7745cfd119d4ed675013584b9c51c6d682712aa57495f8628bf055b09a963d0b",
+        "gcs_generation": "1686259678880049",
+        "download_s": 38.91,
+        "elapsed_s": 45.68
+      }
+    },
+    {
+      "first_byte": 4891855057,
+      "end_exclusive": 4898947072,
+      "file_offset": 4891855057,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4898947072,
+      "end_exclusive": 4903411578,
+      "file_offset": 7092015,
+      "source": {
+        "member": "UHH_555_S02_20210328_140000.flac",
+        "offset": 4891855057,
+        "end": 4903411578,
+        "sha256": "b32827360b4296eeec1be681b512511f9c2dfda0326f621d3364a1058671c1e5",
+        "raw_md5": "29952cd88d434e222a1d6df32641511d",
+        "zenodo_crc32": "3da50600",
+        "compressed_bytes": 11556431,
+        "local_header_sha256": "491fa7f23a41df1fac6faa7c3e4d3724dfcdbbfc0b557ed386934a108a9e5c03",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11554666,
+        "raw_sha256": "f4622051783083913aa3ae22b48d57c647e161deb50da85a266aad96a4a596a4",
+        "gcs_generation": "1686259679011996",
+        "download_s": 43.67,
+        "elapsed_s": 91.88
+      }
+    },
+    {
+      "first_byte": 4903411578,
+      "end_exclusive": 4915724288,
+      "file_offset": 4903411578,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4915724288,
+      "end_exclusive": 4925699625,
+      "file_offset": 1166233,
+      "source": {
+        "member": "UHH_557_S02_20210328_144000.flac",
+        "offset": 4914558055,
+        "end": 4925699625,
+        "sha256": "29a912ceee4a325ac3038f570a07b89fa7affdb3a9ee25960c4cdbae7294004a",
+        "raw_md5": "f099b1b019b0867aacecf64cd6aef712",
+        "zenodo_crc32": "d9da25e2",
+        "compressed_bytes": 11141480,
+        "local_header_sha256": "8b9bc14e1e1460c13a57c9a7a25f19bfb8f0b1534db1653a693d2efa0ce53f9b",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11139780,
+        "raw_sha256": "33c0ecfc4d51390e9f20ca6d6c19ed826f27c3498c3f422e61ee59d17aea6082",
+        "gcs_generation": "1686259679322764",
+        "download_s": 7.69,
+        "elapsed_s": 29.42
+      }
+    },
+    {
+      "first_byte": 4925699625,
+      "end_exclusive": 4932501504,
+      "file_offset": 4925699625,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4932501504,
+      "end_exclusive": 4936740651,
+      "file_offset": 6801879,
+      "source": {
+        "member": "UHH_558_S02_20210328_150000.flac",
+        "offset": 4925699625,
+        "end": 4936740651,
+        "sha256": "c7b4e1ff1da1d0afaa98e30df7969b6e685c3ce08a2e71e4d3561aee93fe5c64",
+        "raw_md5": "40b28468066b0f1d3ea2697d8173186e",
+        "zenodo_crc32": "a1a371bb",
+        "compressed_bytes": 11040936,
+        "local_header_sha256": "143561a0fd6b6637728b5aa603bfaa5c3d0aba78a16ce762868487b56426ffe0",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11039251,
+        "raw_sha256": "5734a4c77691e619f27ab38a9795a7df42d329e305c4635bddb415e7033c0c53",
+        "gcs_generation": "1686259677175208",
+        "download_s": 12.56,
+        "elapsed_s": 91.42
+      }
+    },
+    {
+      "first_byte": 4936740651,
+      "end_exclusive": 4949278720,
+      "file_offset": 4936740651,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4949278720,
+      "end_exclusive": 4966055936,
+      "file_offset": 4949278720,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4966055936,
+      "end_exclusive": 4967145580,
+      "file_offset": 8858918,
+      "source": {
+        "member": "UHH_561_S02_20210328_160000.flac",
+        "offset": 4957197018,
+        "end": 4967145580,
+        "sha256": "cb19ad849e1d4e5d903885aa732d1180b6cba6559ab14c035b84e81dbff4f871",
+        "raw_md5": "d0b8dceb3b5ba78fdbaaf113177219c0",
+        "zenodo_crc32": "633cf27c",
+        "compressed_bytes": 9948472,
+        "local_header_sha256": "db7d9414c72256952c00b7e00bcad67f8b78860678582d9fdb51a2553432efed",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9946952,
+        "raw_sha256": "dfc79526b3ac93f8b2dd740bbf0f511364d388fdb09a215cd19ac37ae25ee305",
+        "gcs_generation": "1686259676874392",
+        "download_s": 5.78,
+        "elapsed_s": 128.07
+      }
+    },
+    {
+      "first_byte": 4967145580,
+      "end_exclusive": 4982833152,
+      "file_offset": 4967145580,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4982833152,
+      "end_exclusive": 4988089126,
+      "file_offset": 5599913,
+      "source": {
+        "member": "UHH_563_S02_20210328_164000.flac",
+        "offset": 4977233239,
+        "end": 4988089126,
+        "sha256": "c2036cc518fbd8347e0103018cc1095d4c85a5ed09983fc74c62be09031ce231",
+        "raw_md5": "26b3e9068f1e0ca7a6ec54ee0e764afa",
+        "zenodo_crc32": "d49bc9c1",
+        "compressed_bytes": 10855797,
+        "local_header_sha256": "571150187a6f5ca72cfa9e1b85b1eccaea5dfe84d1f32100c672cf6bd456f382",
+        "verified_overlap_bytes": 10855887,
+        "uncompressed_bytes": 10854142,
+        "raw_sha256": "dd4acdb6c700532781ee677177ac4d3954a62a1e542f13c6a9b734a2f9c4c594",
+        "gcs_generation": "1686259678012948",
+        "download_s": 24.79,
+        "elapsed_s": 25.07
+      }
+    },
+    {
+      "first_byte": 4988089126,
+      "end_exclusive": 4999610368,
+      "file_offset": 4988089126,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    },
+    {
+      "first_byte": 4999610368,
+      "end_exclusive": 5009361535,
+      "file_offset": 809816,
+      "source": {
+        "member": "UHH_565_S02_20210328_172000.flac",
+        "offset": 4998800552,
+        "end": 5009361535,
+        "sha256": "ba56f76b4572a023dd430276d6ac7bb28314219c819694655b34f194eec039df",
+        "raw_md5": "a0c13a6af417e2b13000ce2bae92df6b",
+        "zenodo_crc32": "33291c16",
+        "compressed_bytes": 10560893,
+        "local_header_sha256": "83fdc44737bc0a57676ca582d4d397405889dd9f7cd791c1dc5de53bba33b4f2",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10559283,
+        "raw_sha256": "33b5595d119032e899814c6c16080d7f1162540a215d67ebf4ed21da7462bc47",
+        "gcs_generation": "1686259676882937",
+        "download_s": 4.92,
+        "elapsed_s": 8.15
+      }
+    },
+    {
+      "first_byte": 5009361535,
+      "end_exclusive": 5019263379,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_566_S02_20210328_180000.flac",
+        "offset": 5009361535,
+        "end": 5019263379,
+        "sha256": "f1ac479cc3c0856e9440857a11230261ef578665955109f202201a07454ade3e",
+        "raw_md5": "15768e7fbb4d02712484dfe96fcd8251",
+        "zenodo_crc32": "ec2236b5",
+        "compressed_bytes": 9901754,
+        "local_header_sha256": "5f774902e356190e7c896e577fb9bae16a60e0e4657a7bdd2e36d495cd661097",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9900244,
+        "raw_sha256": "40553e448969f7654b820e3b4b16c3dd5cc05b98abdd80355fd4aa2cfb9d683c",
+        "gcs_generation": "1686259681321612",
+        "download_s": 35.85,
+        "elapsed_s": 37.22
+      }
+    },
+    {
+      "first_byte": 5019263379,
+      "end_exclusive": 5029126278,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_567_S02_20210328_182000.flac",
+        "offset": 5019263379,
+        "end": 5029126278,
+        "sha256": "872de8a185da5da649d2ee6ba78950735bcad0239e01c12bbb542c879a840b44",
+        "raw_md5": "7fdf49d171e7e88617217ddf469b49c3",
+        "zenodo_crc32": "1921ad14",
+        "compressed_bytes": 9862809,
+        "local_header_sha256": "3884c64fac9d3e5041aa043c0b0993c0f37a57e8bf157f490ee146b486a5c306",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9861304,
+        "raw_sha256": "3a561db832007dc05bcde289a9257a89f0441c21fc76d1a3d55e9df8c63861b0",
+        "gcs_generation": "1686259678634988",
+        "download_s": 12.75,
+        "elapsed_s": 14.25
+      }
+    },
+    {
+      "first_byte": 5029126278,
+      "end_exclusive": 5038658566,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_568_S02_20210328_184000.flac",
+        "offset": 5029126278,
+        "end": 5038658566,
+        "sha256": "78bcc16cd46ff51db5a80e8549ed27f0b3a1cac6cd4f138042f37b2029a45317",
+        "raw_md5": "878659a2250fb4f11fcbe29d5f6ac9fd",
+        "zenodo_crc32": "148bc1ff",
+        "compressed_bytes": 9532198,
+        "local_header_sha256": "16cd85bd03d971c9bd3c3d5fbc3747b33254272a887e347f70b9a69914d421c0",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9530743,
+        "raw_sha256": "44f2945dad80f79d882d34b4db4659f0f7fd5650bec62df384faa03317141cfa",
+        "gcs_generation": "1686259679039140",
+        "download_s": 16.47,
+        "elapsed_s": 17.85
+      }
+    },
+    {
+      "first_byte": 5038658566,
+      "end_exclusive": 5049557004,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_569_S02_20210329_060000.flac",
+        "offset": 5038658566,
+        "end": 5049557004,
+        "sha256": "603645f6ebe73c76448c302a95f88c7812100a96c776d48ed0f4f17e1306a9e0",
+        "raw_md5": "5cb0ad8f73d22ed01ad07ba194d1c324",
+        "zenodo_crc32": "ac042fc2",
+        "compressed_bytes": 10898348,
+        "local_header_sha256": "f15e58130d2092eacfc4e0cdf35179b710fbfa259a51248df98071a42632104d",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10896683,
+        "raw_sha256": "ce6b59c6561b9625a3f3431caafe10b279c945761f2b31d7198f205e60cd4719",
+        "gcs_generation": "1686259680203127",
+        "download_s": 24.63,
+        "elapsed_s": 26.08
+      }
+    },
+    {
+      "first_byte": 5049557004,
+      "end_exclusive": 5060960459,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_570_S02_20210329_062000.flac",
+        "offset": 5049557004,
+        "end": 5060960459,
+        "sha256": "39b4b2f8e56ba5577e4fa3da035a5ac1f9dd6bf131bdbcde84c9434e9223c6c9",
+        "raw_md5": "446d35c0673bd202012f1c5df27f2d6c",
+        "zenodo_crc32": "0200d4ac",
+        "compressed_bytes": 11403365,
+        "local_header_sha256": "cffa34e71404c60bf125f3b90bb99adbb89ce811cf4b406f9f42a5beeb63ac3f",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11401696,
+        "raw_sha256": "386c7b8c6842de5a4579e202155cef9b80572dd31700191307915c258772e930",
+        "gcs_generation": "1686259679134491",
+        "download_s": 27.97,
+        "elapsed_s": 29.45
+      }
+    },
+    {
+      "first_byte": 5060960459,
+      "end_exclusive": 5072248606,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_571_S02_20210329_064000.flac",
+        "offset": 5060960459,
+        "end": 5072248606,
+        "sha256": "a2d207122250a377982d256b215d5036e5799af44185343ffb696f4c86be65c5",
+        "raw_md5": "de96aa1fa776b1b11e368b4c26b1e574",
+        "zenodo_crc32": "f6318c9a",
+        "compressed_bytes": 11288057,
+        "local_header_sha256": "5b7b9e920803367c755d87ff49ad546149149f224266f26ea526b1b2c7906396",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 11286337,
+        "raw_sha256": "47145f382fcc0c031163aac3acffb5815cbabfe270e9cb7b2dc41db11c91a725",
+        "gcs_generation": "1686259678048123",
+        "download_s": 112.41,
+        "elapsed_s": 167.56
+      }
+    },
+    {
+      "first_byte": 5072248606,
+      "end_exclusive": 5082913716,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_572_S02_20210329_070000.flac",
+        "offset": 5072248606,
+        "end": 5082913716,
+        "sha256": "3b866eaa1b9445a8349cf09026f9de20605f6274c5fca837daa0d929abe8a1c8",
+        "raw_md5": "1ffc3e35c59ef92f17bfd668a289f538",
+        "zenodo_crc32": "fa88722e",
+        "compressed_bytes": 10665020,
+        "local_header_sha256": "438174e2daf95fd80de1610e9641b8e10baa8058e1592e92f88bb677144dc62b",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10663395,
+        "raw_sha256": "dc4c73912fe0d2d0325af2e265e6b291cbb9ab3a908ce8ed32b4b1cf704bff4e",
+        "gcs_generation": "1686259680347080",
+        "download_s": 12.38,
+        "elapsed_s": 13.84
+      }
+    },
+    {
+      "first_byte": 5082913716,
+      "end_exclusive": 5093322877,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_573_S02_20210329_072000.flac",
+        "offset": 5082913716,
+        "end": 5093322877,
+        "sha256": "bd03b3d60a50f5c335bfc95fbe5edd3828bdee0f9d3ef2fb15d73b2521d22e8f",
+        "raw_md5": "798d631924ca9b0d217c2eeef8b36606",
+        "zenodo_crc32": "7a4fb807",
+        "compressed_bytes": 10409071,
+        "local_header_sha256": "a958ca8c75ee587e73e024d1b3d6ffca760d4611874a2a833c4fba695ccc6040",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10407481,
+        "raw_sha256": "f67e4b656ea7726d77ddefc3006f0a3e1dce8d8f1edbfd2a5788913054b453da",
+        "gcs_generation": "1686259678437889",
+        "download_s": 16.7,
+        "elapsed_s": 18.13
+      }
+    },
+    {
+      "first_byte": 5093322877,
+      "end_exclusive": 5104013442,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_574_S02_20210329_080000.flac",
+        "offset": 5093322877,
+        "end": 5104013442,
+        "sha256": "33617f7ee225b295b97f90dabcf75c1b115c1074b0ec0fd0cefd4bdfa59360b8",
+        "raw_md5": "8d37b3582ff5edf98be3d1093a8326fe",
+        "zenodo_crc32": "b99182c0",
+        "compressed_bytes": 10690475,
+        "local_header_sha256": "a7a9a7a07145f45bbe0c30eef2fba04d6965053d0b581708b6a7c006421d839c",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10688845,
+        "raw_sha256": "b8617338d709d9e3831b9b014184c13872fe842f92258835b7a7dc040e834e93",
+        "gcs_generation": "1686259680897565",
+        "download_s": 23.13,
+        "elapsed_s": 24.55
+      }
+    },
+    {
+      "first_byte": 5104013442,
+      "end_exclusive": 5114999356,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_575_S02_20210329_082000.flac",
+        "offset": 5104013442,
+        "end": 5114999356,
+        "sha256": "283eaa8bbcf8428b20195313a717707622304226edb999d196abdbbd751e088a",
+        "raw_md5": "00d283dbdfa7573ee8eccf912d317728",
+        "zenodo_crc32": "1b449012",
+        "compressed_bytes": 10985824,
+        "local_header_sha256": "c39b2cebee18634499d553edfb1d6bbb83a8bb006274834ab44407e775867de3",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10984149,
+        "raw_sha256": "49b96c852df26c5c5e885cc2e810dcca16cf2f9ee27f6a4067220bdde03f4ea4",
+        "gcs_generation": "1686259679653682",
+        "download_s": 14.58,
+        "elapsed_s": 16.08
+      }
+    },
+    {
+      "first_byte": 5114999356,
+      "end_exclusive": 5125469924,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_576_S02_20210329_090000.flac",
+        "offset": 5114999356,
+        "end": 5125469924,
+        "sha256": "2f28cad613ad6a6240f1fff3dcd6728775164eb24ce0172d56f075d1cba5d73c",
+        "raw_md5": "825b887c09b7fa82ac9309c317db5bb6",
+        "zenodo_crc32": "6f73b828",
+        "compressed_bytes": 10470478,
+        "local_header_sha256": "6f6caf96ac49dcd0f66e302ed2e87333fae083edd1d0c4d6929ee09099623bc2",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10468878,
+        "raw_sha256": "48522df98ac4a378fb735b63bf2b2610d822adfd4f9bb37577732b4a97f23e39",
+        "gcs_generation": "1686259681094534",
+        "download_s": 16.86,
+        "elapsed_s": 19.5
+      }
+    },
+    {
+      "first_byte": 5125469924,
+      "end_exclusive": 5135678621,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_577_S02_20210329_092000.flac",
+        "offset": 5125469924,
+        "end": 5135678621,
+        "sha256": "5df8ededc534de662b4923bafd39641c82f8d5508642d897d42203ede696863b",
+        "raw_md5": "e67fdd44e1cf2b5a5eaafc5ad6539318",
+        "zenodo_crc32": "14242df8",
+        "compressed_bytes": 10208607,
+        "local_header_sha256": "353cb7a2b7a0c4e1feb760029e04ca5742a10acc5d5a4728c5a9fe2b27fec3e9",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10207047,
+        "raw_sha256": "b4ab3367d6bf37925777000cb79e44cabf3c289105842ff9891c384cdf48f451",
+        "gcs_generation": "1686259677792219",
+        "download_s": 31.31,
+        "elapsed_s": 32.92
+      }
+    },
+    {
+      "first_byte": 5135678621,
+      "end_exclusive": 5145636509,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_578_S02_20210329_094000.flac",
+        "offset": 5135678621,
+        "end": 5145636509,
+        "sha256": "2f39fc2886b2d26aefbedf2f2d0c31d6e2878ab19788b96c96909a7c3335ed1f",
+        "raw_md5": "1ad599cf2b78fdf3e6f0561f8238cab1",
+        "zenodo_crc32": "5366f016",
+        "compressed_bytes": 9957798,
+        "local_header_sha256": "1c949a4f0160814bb21e49343a8c7d8edfb6ea775d00e4ad1d5b37275a6a11b3",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9956278,
+        "raw_sha256": "702caa12629483ca1f08b8e23e1ec8e706f75cf0eb24fa11da665eff566d6a5d",
+        "gcs_generation": "1686259680885000",
+        "download_s": 38.82,
+        "elapsed_s": 41.1
+      }
+    },
+    {
+      "first_byte": 5145636509,
+      "end_exclusive": 5155068266,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_579_S02_20210329_100000.flac",
+        "offset": 5145636509,
+        "end": 5155068266,
+        "sha256": "ab4951e27eb6b1df882e11f2f9aa9d02d243aee00ef61349aeea110addd57113",
+        "raw_md5": "ca0da08028299902543c59dcb718b4b2",
+        "zenodo_crc32": "87d3e631",
+        "compressed_bytes": 9431667,
+        "local_header_sha256": "c49a6190157c5dab75238db672880ff39264ed476b803ac6dfdc5dc283b4509a",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9430227,
+        "raw_sha256": "390ba7d59604cf43083096b97ce8b9d90ce717cef807ad05b2ebd3fe49946685",
+        "gcs_generation": "1686259679383175",
+        "download_s": 22.27,
+        "elapsed_s": 23.7
+      }
+    },
+    {
+      "first_byte": 5155068266,
+      "end_exclusive": 5164070351,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_580_S02_20210329_102000.flac",
+        "offset": 5155068266,
+        "end": 5164070351,
+        "sha256": "d7d24751c2130b39dd0201d5e845185c3ff858d770d6d17144d04c110081995b",
+        "raw_md5": "c5e1d2167cbadddeb9e51569c31ced01",
+        "zenodo_crc32": "8b903166",
+        "compressed_bytes": 9001995,
+        "local_header_sha256": "094e39b104299f6350e17d1196d7abf83fc72b8992dbaa078430878f576a3be9",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9000632,
+        "raw_sha256": "07f6c5d4807af49e50f1722a3f8ef6c722380e28276c72855e7639165b9f32d5",
+        "gcs_generation": "1686259681145102",
+        "download_s": 18.93,
+        "elapsed_s": 21.39
+      }
+    },
+    {
+      "first_byte": 5164070351,
+      "end_exclusive": 5173225337,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_581_S02_20210329_104000.flac",
+        "offset": 5164070351,
+        "end": 5173225337,
+        "sha256": "3a8bfd3ee60ca153d45d02264b3786da6e8e24019188cb828f19dd1daa4af1dd",
+        "raw_md5": "e4a8054aeaf61c89ff0fabf30d5fbc6e",
+        "zenodo_crc32": "b48c60fb",
+        "compressed_bytes": 9154896,
+        "local_header_sha256": "f2ef83da23013cbcf52d972152a3401239d53daa81008039837957a9300e3a4c",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9153505,
+        "raw_sha256": "92e9669a62810559e1672d211443a442496d592eb492ebeb6ebfb7754a1472f9",
+        "gcs_generation": "1686259682778478",
+        "download_s": 22.11,
+        "elapsed_s": 24.14
+      }
+    },
+    {
+      "first_byte": 5173225337,
+      "end_exclusive": 5182143932,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_582_S02_20210329_110000.flac",
+        "offset": 5173225337,
+        "end": 5182143932,
+        "sha256": "61165e80411955deb9a2f4fd2d348c447ac449c4a2d2b8658a185640d164b65c",
+        "raw_md5": "c899410920a40b1b91615e740d54a934",
+        "zenodo_crc32": "27fad0c2",
+        "compressed_bytes": 8918505,
+        "local_header_sha256": "532044e455d72dfab1b0c2b058c7ec9be70eee5b47fccf2eb26bf069fc361464",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8917173,
+        "raw_sha256": "04b41db416509e70b7042449a90fa78383a61f029e15d352702dd83383605e5b",
+        "gcs_generation": "1686259679694074",
+        "download_s": 20.45,
+        "elapsed_s": 23.04
+      }
+    },
+    {
+      "first_byte": 5182143932,
+      "end_exclusive": 5190960267,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_583_S02_20210329_112000.flac",
+        "offset": 5182143932,
+        "end": 5190960267,
+        "sha256": "827b1f8829f731c4a0a3a4b764ee5c2fdca561115a4ced503bff264694da49d1",
+        "raw_md5": "fb5fa8d97975158523016c8b72e2c002",
+        "zenodo_crc32": "4d36bec0",
+        "compressed_bytes": 8816245,
+        "local_header_sha256": "e7efde458d04b7458188893d0ccc7e522c279b082ac56e7c7c40696a1820d060",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8815013,
+        "raw_sha256": "8343e2ce2166950e37e0e5736e682c04aabdab32f567c3f45cc1f8655a3c2166",
+        "gcs_generation": "1686259679435296",
+        "download_s": 9.25,
+        "elapsed_s": 11.27
+      }
+    },
+    {
+      "first_byte": 5190960267,
+      "end_exclusive": 5199895782,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_584_S02_20210329_114000.flac",
+        "offset": 5190960267,
+        "end": 5199895782,
+        "sha256": "6b17485d652aac8151c5d53fc33258b29a7898a77558e8c93d0199e3f8e5eb8a",
+        "raw_md5": "2e92fc5e72827630b7df8dfa5593f6d7",
+        "zenodo_crc32": "0248614d",
+        "compressed_bytes": 8935425,
+        "local_header_sha256": "2d6b4dda04ca114e7b660735c2fb2d49b131fb8b1f00e086d17450eea855577e",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8934168,
+        "raw_sha256": "bd832b353e1b2a51cf6eeed18a7514b9463bb2c5dd936b24090302c470c3e71d",
+        "gcs_generation": "1686259681616450",
+        "download_s": 314.74,
+        "elapsed_s": 317.6
+      }
+    },
+    {
+      "first_byte": 5199895782,
+      "end_exclusive": 5208753497,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_585_S02_20210329_120000.flac",
+        "offset": 5199895782,
+        "end": 5208753497,
+        "sha256": "5e2923e178842f6b3f9c6d7761407722e307303325792a670c274655fd801334",
+        "raw_md5": "5292e83d185ca52b60fbd567d637b84b",
+        "zenodo_crc32": "93f7c589",
+        "compressed_bytes": 8857625,
+        "local_header_sha256": "91e40b5b2e89ad7dddb2d4d58f9d2f5a6e98ec72148fc7ddb4103d5a209bd9c0",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8856562,
+        "raw_sha256": "e6c0e6c0e5009cf7ef290c8b73bd868c4d41f884336ee130b27d50ce57f85479",
+        "gcs_generation": "1686259678416976",
+        "download_s": 51.87,
+        "elapsed_s": 54.65
+      }
+    },
+    {
+      "first_byte": 5208753497,
+      "end_exclusive": 5218155082,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_586_S02_20210329_122000.flac",
+        "offset": 5208753497,
+        "end": 5218155082,
+        "sha256": "99bcbbe93fa2fd5b70e640e8c9aad74176e9619b95b4b5204f93cb617e69db9c",
+        "raw_md5": "22f3842af1fdff683102eab84cbac88c",
+        "zenodo_crc32": "d05a215b",
+        "compressed_bytes": 9401495,
+        "local_header_sha256": "585c435244ca4c9c40245f3c81f5054ff168cc0866427ef6501f3e5ac4e279a6",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9400060,
+        "raw_sha256": "b1106ad25dd44d9d787a53dae8b444a3d40d49933d240ea951e1aefda03b525b",
+        "gcs_generation": "1686259679998315",
+        "download_s": 160.47,
+        "elapsed_s": 162.18
+      }
+    },
+    {
+      "first_byte": 5218155082,
+      "end_exclusive": 5227904843,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_587_S02_20210329_124000.flac",
+        "offset": 5218155082,
+        "end": 5227904843,
+        "sha256": "084226034e9a474d675fd922280ddb4f1642497157b631a0acd44331069194da",
+        "raw_md5": "81b5e859d97713f09d5245450c7ea69f",
+        "zenodo_crc32": "d9152f13",
+        "compressed_bytes": 9749671,
+        "local_header_sha256": "887535ae745d9b748092ccfefa20041d7f82670f6302be725b475728b68e8db8",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9748181,
+        "raw_sha256": "202d896cf9c154c6ed4902daaf54e30a28cd162f002b27f1af0163a9c08d91d7",
+        "gcs_generation": "1686259681086983",
+        "download_s": 103.21,
+        "elapsed_s": 106.11
+      }
+    },
+    {
+      "first_byte": 5227904843,
+      "end_exclusive": 5238273809,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_588_S02_20210329_130000.flac",
+        "offset": 5227904843,
+        "end": 5238273809,
+        "sha256": "adcb6a924b5cce4363edba7606b2ad46babda6ac662f3c6c78755922ff5ddb68",
+        "raw_md5": "1a04a39eebcfb8ab04347b54b6906929",
+        "zenodo_crc32": "3c63f04f",
+        "compressed_bytes": 10368876,
+        "local_header_sha256": "3cf6dd283247872aa7e80df07c44e2bc3ccec5a71aaaf69de8678af387a4e75e",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10367296,
+        "raw_sha256": "700838cc76b5a412e057305e41850cef1a2582b360ad1b0ea30c1ba103250bac",
+        "gcs_generation": "1686259680546817",
+        "download_s": 211.17,
+        "elapsed_s": 220.45
+      }
+    },
+    {
+      "first_byte": 5238273809,
+      "end_exclusive": 5248797156,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_589_S02_20210329_132000.flac",
+        "offset": 5238273809,
+        "end": 5248797156,
+        "sha256": "87442fee5f5b601b143126fd0e0b2188ba3226a14f4c412421f17aa05902cabc",
+        "raw_md5": "ec4991fffcbb7ce10faa36af07d7ca65",
+        "zenodo_crc32": "3c24ab6c",
+        "compressed_bytes": 10523257,
+        "local_header_sha256": "0d814eac2dfde7ea9052e9cdaf1490fd499fd7477aae046f3dd91f541b5a69ca",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10521652,
+        "raw_sha256": "d074c48ae4c2685d6db0c6dcde4e5e435e9e117ce687e1ce4e0443b682792270",
+        "gcs_generation": "1686259676883101",
+        "download_s": 260.56,
+        "elapsed_s": 262.73
+      }
+    },
+    {
+      "first_byte": 5248797156,
+      "end_exclusive": 5258872274,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_590_S02_20210329_134000.flac",
+        "offset": 5248797156,
+        "end": 5258872274,
+        "sha256": "8d164dc8a46908ef7d3aaceaf2e2625d3603180b51426b15eb26910fc08549d0",
+        "raw_md5": "8e2d973c3c2f52e4dd4614ed443639b2",
+        "zenodo_crc32": "d77c6f39",
+        "compressed_bytes": 10075028,
+        "local_header_sha256": "9f305a2ce2462cc158ecf4cbf5dcb33db5a21b08426b893e7be483f055031a30",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10073493,
+        "raw_sha256": "187b8d51ec4b63e650b2df2f31d53e019476f826f30b1af9715559706b9e354c",
+        "gcs_generation": "1686259679935644",
+        "download_s": 198.14,
+        "elapsed_s": 203.72
+      }
+    },
+    {
+      "first_byte": 5258872274,
+      "end_exclusive": 5268142691,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_591_S02_20210329_140000.flac",
+        "offset": 5258872274,
+        "end": 5268142691,
+        "sha256": "cebf16b9bd476e07f866efa31e197abb19bc53884b718b1c36f66e647222e1c7",
+        "raw_md5": "0823bb599322e5d46c0fc5f27d5d5da0",
+        "zenodo_crc32": "2b58911e",
+        "compressed_bytes": 9270327,
+        "local_header_sha256": "dbccd78cf256ec70782070e2bdef554fab2c06faa3db4500612c654fbb2f7f87",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9268923,
+        "raw_sha256": "695a22e121d235b2f7cefe5e4091d6f726a136ef96b524e554790e12e7e2e53d",
+        "gcs_generation": "1686259680321255",
+        "download_s": 336.12,
+        "elapsed_s": 343.03
+      }
+    },
+    {
+      "first_byte": 5268142691,
+      "end_exclusive": 5277580716,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_592_S02_20210329_142000.flac",
+        "offset": 5268142691,
+        "end": 5277580716,
+        "sha256": "ccd1fbdf4dcb7aba724ac3790569a40b6ac1c4157e50457ffd24e8f6fee0235b",
+        "raw_md5": "0c5dbede5d5b852ad6e9541389d70c31",
+        "zenodo_crc32": "e4b088b5",
+        "compressed_bytes": 9437935,
+        "local_header_sha256": "0bdc0e4ff2b1a680ab109850d5a00eb5a7286a26f3075d9d0a15644c2ed1145d",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9436495,
+        "raw_sha256": "1668b9b031d76b79dfd65db6d9df1bec188f43a26b49bb88d09cf519d9c81632",
+        "gcs_generation": "1686259679494312",
+        "download_s": 350.09,
+        "elapsed_s": 354.09
+      }
+    },
+    {
+      "first_byte": 5277580716,
+      "end_exclusive": 5287050978,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_593_S02_20210329_144000.flac",
+        "offset": 5277580716,
+        "end": 5287050978,
+        "sha256": "d1245afbaabce41c6e230c282c1e7302ba495ceee436ca165b2bc746abf7cbe4",
+        "raw_md5": "1c47d9777499372dfb1cf0eb1d09ecda",
+        "zenodo_crc32": "0e3d7947",
+        "compressed_bytes": 9470172,
+        "local_header_sha256": "fc318387aca90639d0bb355c3e6b4d3a2a1d86e084f6592ee24dc95d88e03a6e",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9468727,
+        "raw_sha256": "fa7e84d0f56fa75ae8bd3830aec344f4d8b883292ce0067174833dffbc87c925",
+        "gcs_generation": "1686259677058850",
+        "download_s": 422.25,
+        "elapsed_s": 426.83
+      }
+    },
+    {
+      "first_byte": 5287050978,
+      "end_exclusive": 5297591978,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_594_S02_20210329_150000.flac",
+        "offset": 5287050978,
+        "end": 5297591978,
+        "sha256": "6e1f7608c972a83985322a76a9d8cd8636a656e22d1c0a6a5c88726a39603ea3",
+        "raw_md5": "2c877d52fb52f2a0fbe49f15a8291e65",
+        "zenodo_crc32": "23272e55",
+        "compressed_bytes": 10540910,
+        "local_header_sha256": "2a84e816c7fe4c57300a995b7567588d0f4ecb09915ea63af1941560772623a6",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10539300,
+        "raw_sha256": "06ab50ab7cd0e89917c55aa7a41f59ce7606f5292268769db74f04949c25558a",
+        "gcs_generation": "1686259678798730",
+        "download_s": 520.88,
+        "elapsed_s": 525.9
+      }
+    },
+    {
+      "first_byte": 5297591978,
+      "end_exclusive": 5307970587,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_595_S02_20210329_152000.flac",
+        "offset": 5297591978,
+        "end": 5307970587,
+        "sha256": "b3988d0150b4935d74d181cb212781cdecd84b7bef0041a95343c0359a54901f",
+        "raw_md5": "e5c99c318fafcffa5acd013dd7e37d9b",
+        "zenodo_crc32": "f972af1f",
+        "compressed_bytes": 10378519,
+        "local_header_sha256": "3d185f38f3c05336a29f5a01ddfd783ab5a1738b1900f96b688c470970cb513a",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10376934,
+        "raw_sha256": "11807f7d33f66bac978d3f7c3c4b095a7c52ca0727e459234dea6395ad441270",
+        "gcs_generation": "1686259677913886",
+        "download_s": 340.9,
+        "elapsed_s": 343.19
+      }
+    },
+    {
+      "first_byte": 5307970587,
+      "end_exclusive": 5318826329,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_596_S02_20210329_154000.flac",
+        "offset": 5307970587,
+        "end": 5318826329,
+        "sha256": "d9dc7cc099ed56b777afe7f48e00dc495c2a5d1c16d075a8c3db928c0f8dbbea",
+        "raw_md5": "caf1a2e46781558559aa251f07847aa8",
+        "zenodo_crc32": "0f267abd",
+        "compressed_bytes": 10855652,
+        "local_header_sha256": "9763bf089dac2fa86d9782944dc6653ad19f2a7064fd64bf13700fd0f05bda99",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10853997,
+        "raw_sha256": "cbcedb6d0852afbfa1229bc0e213a23a5c1aa1140fe331a86a36466cfb30cc05",
+        "gcs_generation": "1686259679392095",
+        "download_s": 366.05,
+        "elapsed_s": 368.21
+      }
+    },
+    {
+      "first_byte": 5318826329,
+      "end_exclusive": 5329436729,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_597_S02_20210329_160000.flac",
+        "offset": 5318826329,
+        "end": 5329436729,
+        "sha256": "75432347bc03642c02136da6e35f200333366d97e9eecc843a90de49ed169a7f",
+        "raw_md5": "32393cc12e341781051c297079fb187d",
+        "zenodo_crc32": "b9a6941c",
+        "compressed_bytes": 10610310,
+        "local_header_sha256": "d7b68da04bbfc2deed652b01c70c03ad3d6d276ae40cf7ada6227a927a81a3f2",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10608690,
+        "raw_sha256": "662818336f8997c7fd54f864622945f9dba65b8c389d3a1aad2c1dfabd2d0137",
+        "gcs_generation": "1686259681193552",
+        "download_s": 154.82,
+        "elapsed_s": 158.17
+      }
+    },
+    {
+      "first_byte": 5329436729,
+      "end_exclusive": 5339596884,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_598_S02_20210329_162000.flac",
+        "offset": 5329436729,
+        "end": 5339596884,
+        "sha256": "42414a3a7215ddda90c96b4a344abb884858976aae7ba676845ba84e783ffe27",
+        "raw_md5": "06562260d808f4d98e7477efab97daa3",
+        "zenodo_crc32": "d847e87f",
+        "compressed_bytes": 10160065,
+        "local_header_sha256": "d43631c2ab4f699be73ab2601d1905e143aa36273447e7f5cb2d96206815885b",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10158515,
+        "raw_sha256": "fa6340540ccc3d03d4b3a198122f1dd2d4e084a56d872561f68e6efba8df6d4a",
+        "gcs_generation": "1686259680229669",
+        "download_s": 336.92,
+        "elapsed_s": 348.3
+      }
+    },
+    {
+      "first_byte": 5339596884,
+      "end_exclusive": 5349379462,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_599_S02_20210329_164000.flac",
+        "offset": 5339596884,
+        "end": 5349379462,
+        "sha256": "e1e8b734a7b97bad253a695525cfc573fe86b3f9a0410f790e33d6749d69d2df",
+        "raw_md5": "f174383a010a357c7b3d9d29a5783ecd",
+        "zenodo_crc32": "f6233e5d",
+        "compressed_bytes": 9782488,
+        "local_header_sha256": "f5ff766516421968c3cd37db1a587701f0abf2c74bbfa89d6b4557b5a8ab9dc1",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9780993,
+        "raw_sha256": "0b38a2c6febb4fcaa5b36065a2ac1321402ed1f91e47da4991f202309c0b716f",
+        "gcs_generation": "1686259680281502",
+        "download_s": 313.86,
+        "elapsed_s": 319.48
+      }
+    },
+    {
+      "first_byte": 5349379462,
+      "end_exclusive": 5359254995,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_600_S02_20210329_170000.flac",
+        "offset": 5349379462,
+        "end": 5359254995,
+        "sha256": "3e64cdd2f1390d9a4650487e929873c92c419a3f9257996e763406e25e6ed996",
+        "raw_md5": "c87f64881bd987358985296403b74c39",
+        "zenodo_crc32": "7a6d2607",
+        "compressed_bytes": 9875443,
+        "local_header_sha256": "d04920d8c4a7e5698cc3833ab00942b9f0d008942a1c9eba92c49b9721984f6f",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9873938,
+        "raw_sha256": "b8fb6ee3f3a4f09056a24e535d8eea9f6534730cdb743933464367d8d175030c",
+        "gcs_generation": "1686259680144580",
+        "download_s": 86.4,
+        "elapsed_s": 91.6
+      }
+    },
+    {
+      "first_byte": 5359254995,
+      "end_exclusive": 5369160687,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_601_S02_20210329_172000.flac",
+        "offset": 5359254995,
+        "end": 5369160687,
+        "sha256": "866112580385112737197167e46ba656513efed08cbbbb2d39d0b2d07e34b309",
+        "raw_md5": "2538a8ba9b3165f4bfaecdbb0deca69a",
+        "zenodo_crc32": "9df1aa64",
+        "compressed_bytes": 9905602,
+        "local_header_sha256": "85072c78d12853aa3cb722c0b65065e8fb3f860dc2437b9cc9592a73c11fc006",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9904092,
+        "raw_sha256": "01b74a0959bd724e4977035e973c5f0ada7d0bfbad3152779eb91c18ed7ff570",
+        "gcs_generation": "1686259679238392",
+        "download_s": 107.8,
+        "elapsed_s": 119.25
+      }
+    },
+    {
+      "first_byte": 5369160687,
+      "end_exclusive": 5379163868,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_602_S02_20210329_174000.flac",
+        "offset": 5369160687,
+        "end": 5379163868,
+        "sha256": "61a2719b56408941c4ad48f11a652bc085a20a5ee9c8235fe73a97135db6e17d",
+        "raw_md5": "febd784ac5ffc5b53c6d0d5563d7201d",
+        "zenodo_crc32": "ebe3086f",
+        "compressed_bytes": 10003091,
+        "local_header_sha256": "73eeb59ef80aeac2ec85a058169f34e89d13a297d38aee18fbfb9b42d658f2c4",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10001566,
+        "raw_sha256": "cc0e0de0f10129cebd68d6f6b10d3500a6eb2b260af032183fe81a0bd6bbaa16",
+        "gcs_generation": "1686259676925786",
+        "download_s": 286.71,
+        "elapsed_s": 289.51
+      }
+    },
+    {
+      "first_byte": 5379163868,
+      "end_exclusive": 5388948172,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_603_S02_20210329_180000.flac",
+        "offset": 5379163868,
+        "end": 5388948172,
+        "sha256": "60ec32d05bf0bce7c4b86b262a3c7311d382de0a54ad419ee2e80dc51f169d16",
+        "raw_md5": "97eb4649ae012ee1ab9129c9d5041f53",
+        "zenodo_crc32": "056fd05b",
+        "compressed_bytes": 9784214,
+        "local_header_sha256": "432239dd5228dd1465f5224244c71046f092d67f868a877c5a01b24f8dd1d2f0",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9782719,
+        "raw_sha256": "570fde045b3df21d514980bca3fd3146dd6044188ad7c3c61f15d755aa12b684",
+        "gcs_generation": "1686259677631464",
+        "download_s": 378.98,
+        "elapsed_s": 381.77
+      }
+    },
+    {
+      "first_byte": 5388948172,
+      "end_exclusive": 5398703464,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_604_S02_20210329_182000.flac",
+        "offset": 5388948172,
+        "end": 5398703464,
+        "sha256": "ac21614e1838927fd0f0a454ae7e2172946cc190ebb4445b42aba3fd0405a754",
+        "raw_md5": "e0eed2c041db4cb0439d55f2e2c0a1f9",
+        "zenodo_crc32": "33f41390",
+        "compressed_bytes": 9755202,
+        "local_header_sha256": "0e30a1bc4a9776b383646f634703c2d5175f75fc9b99fa5c0136164b3d4ffc7e",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9753712,
+        "raw_sha256": "0cde4911a70382f2539bfa944219bab1a97488fd72c6d6586637651ba2167a1a",
+        "gcs_generation": "1686259680769022",
+        "download_s": 32.0,
+        "elapsed_s": 34.52
+      }
+    },
+    {
+      "first_byte": 5398703464,
+      "end_exclusive": 5408165795,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_605_S02_20210329_184000.flac",
+        "offset": 5398703464,
+        "end": 5408165795,
+        "sha256": "878368f16057bbb929cad58df7aaf3c1236e4b3fab9cb71e6ccdca9c35254466",
+        "raw_md5": "a87847071e2f252fa452868ca22df074",
+        "zenodo_crc32": "0c15aed0",
+        "compressed_bytes": 9462241,
+        "local_header_sha256": "924dc2c63f5c844752037d8624feaf14e3de531304bc715513cd8d2ab27fd92b",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9460796,
+        "raw_sha256": "09bda6bc565ebcea07e36fe5b29758fde70d26848ad59a6800ea2779c995d6e3",
+        "gcs_generation": "1686259680340549",
+        "download_s": 176.05,
+        "elapsed_s": 178.65
+      }
+    },
+    {
+      "first_byte": 5408165795,
+      "end_exclusive": 5416215194,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_606_S02_20210330_054000.flac",
+        "offset": 5408165795,
+        "end": 5416215194,
+        "sha256": "71b21798d5cce724541ace71b5b41950f831eff68ca37db44df9f92b9b084c99",
+        "raw_md5": "0805c2ea582361ba47dfeaa315570729",
+        "zenodo_crc32": "9089446b",
+        "compressed_bytes": 8049309,
+        "local_header_sha256": "315d932c70ed512a3283fd3c64cdbdc6231ec4e0e457205557f37585b44ed9f1",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8048730,
+        "raw_sha256": "46e2b330bc1f5a8e8da832300715b54c7333a5e96fad16054a258723199abc8e",
+        "gcs_generation": "1686259676924354",
+        "download_s": 39.36,
+        "elapsed_s": 42.12
+      }
+    },
+    {
+      "first_byte": 5416215194,
+      "end_exclusive": 5426316871,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_607_S02_20210330_060000.flac",
+        "offset": 5416215194,
+        "end": 5426316871,
+        "sha256": "d16359fcbba07128496a9cb3429baf2ddbfda1aafb569186d3b617a298d15fda",
+        "raw_md5": "774570990ede6fe7b9357e60c6812395",
+        "zenodo_crc32": "f1dd9411",
+        "compressed_bytes": 10101587,
+        "local_header_sha256": "89d6da28ee811403f8a841232c14abbcf733f9342fe1ceb695aaabb2390331dd",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 10100050,
+        "raw_sha256": "7eddc93e1c2794d474f6dbc895a6c5dd69b706aabf67d7e51163ae5e8c357a33",
+        "gcs_generation": "1686259680132040",
+        "download_s": 142.82,
+        "elapsed_s": 145.1
+      }
+    },
+    {
+      "first_byte": 5426316871,
+      "end_exclusive": 5435567341,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_608_S02_20210330_062000.flac",
+        "offset": 5426316871,
+        "end": 5435567341,
+        "sha256": "22483a7c90c2b5b31374ddddea67d6ed14ff60ab1687c186da3c8d994c6dfcca",
+        "raw_md5": "0a850e289245bf8b29189dbbe943e49c",
+        "zenodo_crc32": "3e24ae46",
+        "compressed_bytes": 9250380,
+        "local_header_sha256": "f69fe37c7750249256b2c3bb1bd3f1f7e80c88b7c8b46fb2f80ecf8c038c65f9",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9248993,
+        "raw_sha256": "56423d6126a9c0df817426808e57c22fbecc0c389bb23599f28001eca69551cf",
+        "gcs_generation": "1686259680676729",
+        "download_s": 144.5,
+        "elapsed_s": 147.28
+      }
+    },
+    {
+      "first_byte": 5435567341,
+      "end_exclusive": 5444758098,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_609_S02_20210330_064000.flac",
+        "offset": 5435567341,
+        "end": 5444758098,
+        "sha256": "dda1692ba0ef603e9f423d69b3e51696f60023c4eba406093b1c0e7d3926db3d",
+        "raw_md5": "a9a533c1d7c6c5de3da7237bd37b8809",
+        "zenodo_crc32": "0ebde31a",
+        "compressed_bytes": 9190667,
+        "local_header_sha256": "aaff79248676d05a4adb0e23c040ddfe6a68096166ec34928d6d7fbf3999b882",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9189324,
+        "raw_sha256": "21567ed8d594128de5e6d68f192b5a7b4d8694b7722da94659c0ff62cbcf531c",
+        "gcs_generation": "1686259679817458",
+        "download_s": 148.52,
+        "elapsed_s": 150.81
+      }
+    },
+    {
+      "first_byte": 5444758098,
+      "end_exclusive": 5453671293,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_610_S02_20210330_070000.flac",
+        "offset": 5444758098,
+        "end": 5453671293,
+        "sha256": "7b9812789df677683b15505ba312cce55a7c57ac9019bc715bf7734945f53c18",
+        "raw_md5": "e923ce2262261d96d616882c4d59ff91",
+        "zenodo_crc32": "671e5eb4",
+        "compressed_bytes": 8913105,
+        "local_header_sha256": "b468c0dea58cb2a2bdfa3c81a9be7c0a2356c67b4dbc20d278f74b0f7a0e2150",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8911879,
+        "raw_sha256": "62e9722e518f7762a2df0003cfad16d2fa9c25e41179ff3aa0f0227278e047bf",
+        "gcs_generation": "1686259678058697",
+        "download_s": 95.19,
+        "elapsed_s": 97.96
+      }
+    },
+    {
+      "first_byte": 5453671293,
+      "end_exclusive": 5462642894,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_611_S02_20210330_072000.flac",
+        "offset": 5453671293,
+        "end": 5462642894,
+        "sha256": "b3a8ba25bb80920a8154e84982048c1cbc246760d80314114a4980a99e58daca",
+        "raw_md5": "2b57ae429240d1a758536111a203a887",
+        "zenodo_crc32": "a72eeaaa",
+        "compressed_bytes": 8971511,
+        "local_header_sha256": "655f68d9e974df0751a4fefc14511b53225b5124cde4b38a5e46ef9ba258e558",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8970225,
+        "raw_sha256": "b498e3322993b06cb5a43aa5a5dba103b8d1b74841acd276c4b2de50217a2d6d",
+        "gcs_generation": "1686259678930572",
+        "download_s": 191.33,
+        "elapsed_s": 194.73
+      }
+    },
+    {
+      "first_byte": 5462642894,
+      "end_exclusive": 5471591713,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_612_S02_20210330_074000.flac",
+        "offset": 5462642894,
+        "end": 5471591713,
+        "sha256": "d08666d47c0d5fe3cc6abe2ba32e17d916c12103762f282a2e8a490106d96522",
+        "raw_md5": "a4529144982b617c5b00172815df3014",
+        "zenodo_crc32": "15e36d1b",
+        "compressed_bytes": 8948729,
+        "local_header_sha256": "3de2615eed73d4959adbc0305d39210fe7287a2aa5ac5ff489d4acadad956114",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8947432,
+        "raw_sha256": "6971b93385573400f0c4ba22b71684c8418007435ca0a43eab1ef6b9563fac5e",
+        "gcs_generation": "1686259681336414",
+        "download_s": 246.66,
+        "elapsed_s": 250.09
+      }
+    },
+    {
+      "first_byte": 5471591713,
+      "end_exclusive": 5479694508,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_613_S02_20220312_060000.flac",
+        "offset": 5471591713,
+        "end": 5479694508,
+        "sha256": "0c437e9810be646ddd048887f4a224f0676c604961a71fb1785a8980c85e8b4d",
+        "raw_md5": "e8a1538ecde0d3a60837c01c4d360a88",
+        "zenodo_crc32": "65835b50",
+        "compressed_bytes": 8102705,
+        "local_header_sha256": "bc6e8e5120b8b1730fe7057cd02e0055f7a93c2c2209ee4a4e1690a170f4b4b3",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 8104416,
+        "raw_sha256": "3e7e7849bcaf629ab5fc723b916517e2c9bdf561a236af144e2ac9a60a0c8fad",
+        "gcs_generation": "1686259681552431",
+        "download_s": 209.38,
+        "elapsed_s": 213.22
+      }
+    },
+    {
+      "first_byte": 5479694508,
+      "end_exclusive": 5494554168,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_614_S02_20220322_071700.flac",
+        "offset": 5479694508,
+        "end": 5494554168,
+        "sha256": "ecee164b037533140c50295047dde2b913c29444d55b479f0ed21b4f98484812",
+        "raw_md5": "4e17960e965f7b0211898772a0f98368",
+        "zenodo_crc32": "90e5b5bb",
+        "compressed_bytes": 14859570,
+        "local_header_sha256": "ba928d0b86009655d4839d726616c2ce43bffd783b9a290048969fc5eb5d698a",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 14857437,
+        "raw_sha256": "e3e581ccdd24236f547982ee3a2a87c9dc56a9d098bf4861664431de049f725d",
+        "gcs_generation": "1686259680651958",
+        "download_s": 433.59,
+        "elapsed_s": 437.36
+      }
+    },
+    {
+      "first_byte": 5494554168,
+      "end_exclusive": 5510050766,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_615_S02_20220322_073800.flac",
+        "offset": 5494554168,
+        "end": 5510050766,
+        "sha256": "24109dafd2dd862877d84a18a0f4cdd2db0a52053d3d6888e0cc2cb26efbd69e",
+        "raw_md5": "1c4550169aa0f932bebbc8acd1c916ec",
+        "zenodo_crc32": "8923c60a",
+        "compressed_bytes": 15496508,
+        "local_header_sha256": "a8c96a7fdeb675c376a128e7d3458fc0565f817146954be69f78f705da2efab6",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 15494223,
+        "raw_sha256": "a1365cbc1bbd0d4204f2eb80b2dd6917c444f33ab2ed8a7c895f119bd75625da",
+        "gcs_generation": "1686259678260994",
+        "download_s": 705.36,
+        "elapsed_s": 709.46
+      }
+    },
+    {
+      "first_byte": 5510050766,
+      "end_exclusive": 5524512044,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_616_S02_20220322_074200.flac",
+        "offset": 5510050766,
+        "end": 5524512044,
+        "sha256": "b5a70e4e8718de2c0714f11cdb5e5ad1e33685ab28bae8780aa59e5fa949f492",
+        "raw_md5": "d7bc9089b18ca5e6584296ac6d85d961",
+        "zenodo_crc32": "2bb1c794",
+        "compressed_bytes": 14461188,
+        "local_header_sha256": "acdda74871487f4c4fc7d38ad53e52e3adf13d2c2d77746772f99fbeca200582",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 14459159,
+        "raw_sha256": "1d8dc1647a3f60a16636725d9df201ed9257fb0187f1e80fe11113aee7c2e588",
+        "gcs_generation": "1686259680196167",
+        "download_s": 924.47,
+        "elapsed_s": 934.38
+      }
+    },
+    {
+      "first_byte": 5524512044,
+      "end_exclusive": 5540006202,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_617_S02_20220322_075900.flac",
+        "offset": 5524512044,
+        "end": 5540006202,
+        "sha256": "42e6cbccc7b8d34c19605cf86c850b50ffbf66853ca60d82c3b69c4fd7b2c8af",
+        "raw_md5": "5977cc7bf7dc5351425f645b62bd03f7",
+        "zenodo_crc32": "20649e49",
+        "compressed_bytes": 15494068,
+        "local_header_sha256": "915cda04a356c528e644e4493df6d45e083ec5ebece7abd183d65f253b0b8354",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 15491744,
+        "raw_sha256": "62aedeca83de56f6cf7fed81a8eb6836af1142f6fece207d11deb44e8206a7c4",
+        "gcs_generation": "1686259680331097",
+        "download_s": 881.23,
+        "elapsed_s": 883.36
+      }
+    },
+    {
+      "first_byte": 5540006202,
+      "end_exclusive": 5554561306,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_618_S02_20220322_081700.flac",
+        "offset": 5540006202,
+        "end": 5554561306,
+        "sha256": "c79f6966e9c1d939cb5a7d6a7db07ee72a101fff3e2b3f726481eec160b7da43",
+        "raw_md5": "03faa6c2a002a82f47ca7781cd88f3cb",
+        "zenodo_crc32": "1f6f3daf",
+        "compressed_bytes": 14555014,
+        "local_header_sha256": "e8123a40f23a552dc44fa58f726718f44d58d5781d621e658d449e77d946e623",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 14553391,
+        "raw_sha256": "5aa5e50eabbe627aeab6acbb620fa316d919b3a6c76e537029b8f325e58a8564",
+        "gcs_generation": "1686259679854383",
+        "download_s": 583.57,
+        "elapsed_s": 585.63
+      }
+    },
+    {
+      "first_byte": 5554561306,
+      "end_exclusive": 5570535150,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_619_S02_20220322_084800.flac",
+        "offset": 5554561306,
+        "end": 5570535150,
+        "sha256": "aed743e2c290264dc1bcada634b6fbeca0c2c5fbff33595b1161fba8a322765d",
+        "raw_md5": "a6059d7926d37c527dee438d5d10d738",
+        "zenodo_crc32": "f6d98add",
+        "compressed_bytes": 15973754,
+        "local_header_sha256": "dc7be8009c8fe9b9659119fd733051dd0c237819bba1b6ebd44f9d776be8050f",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 15972403,
+        "raw_sha256": "c7f8b2ac819c31459e13c42377f4efcf2f6ee0a14de88f2bbcc32c0ef5d7fe48",
+        "gcs_generation": "1686259677110318",
+        "download_s": 479.13,
+        "elapsed_s": 484.9
+      }
+    },
+    {
+      "first_byte": 5570535150,
+      "end_exclusive": 5585147244,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_620_S02_20220322_094000.flac",
+        "offset": 5570535150,
+        "end": 5585147244,
+        "sha256": "2020a877c11f9a0bb068930a19a6d98fad918e460cad3e302f59f2520e4c90a5",
+        "raw_md5": "fd9945b02f49540cc008850327847d1a",
+        "zenodo_crc32": "83fd5126",
+        "compressed_bytes": 14612004,
+        "local_header_sha256": "7427be8ec586a575b1bdf3df850440dc1de2d8c59026825609052f0b16cc0550",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 14610022,
+        "raw_sha256": "10d7caa5cc809862f2bbb018b0e19b59726632186d268450e4c7c977d9874744",
+        "gcs_generation": "1686259679908854",
+        "download_s": 337.66,
+        "elapsed_s": 340.37
+      }
+    },
+    {
+      "first_byte": 5585147244,
+      "end_exclusive": 5600810739,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_621_S02_20220322_094900.flac",
+        "offset": 5585147244,
+        "end": 5600810739,
+        "sha256": "8b21b2b0742e78f5d30640e445ac8acb97c3e592418e354b061a0f2eb0de3092",
+        "raw_md5": "a3b91cb2aa2bed6a7d2ccf84af967b8e",
+        "zenodo_crc32": "e22d4d72",
+        "compressed_bytes": 15663405,
+        "local_header_sha256": "06a1bf34a49daaa24878387411e4aa28edd623cf664a0a603480a547c6ef4ac8",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 15661064,
+        "raw_sha256": "7e128de7a67ffd351beb7d655c855a574e00241ab1059a745f8b6874c40589ed",
+        "gcs_generation": "1686259680444805",
+        "download_s": 284.16,
+        "elapsed_s": 286.83
+      }
+    },
+    {
+      "first_byte": 5600810739,
+      "end_exclusive": 5616356413,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_622_S02_20220322_102600.flac",
+        "offset": 5600810739,
+        "end": 5616356413,
+        "sha256": "1bb6258944dd48f0ba299f7a3154f786600cd0fe2576c0ef5382ad314a5116f0",
+        "raw_md5": "537d07906961106e4e30ab06972c4cfb",
+        "zenodo_crc32": "5a1860a3",
+        "compressed_bytes": 15545584,
+        "local_header_sha256": "e90cf3c4fdc1bac7c0c2b4e24da1c4858016575f266727af1c9cc8077254c29f",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 15543289,
+        "raw_sha256": "d8fda39811eef47a5484d9288c3a1e4303c1b59e5b76b6f1b92315213ab7c915",
+        "gcs_generation": "1686259677059226",
+        "download_s": 488.28,
+        "elapsed_s": 490.56
+      }
+    },
+    {
+      "first_byte": 5616356413,
+      "end_exclusive": 5630595864,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_623_S02_20220323_072800.flac",
+        "offset": 5616356413,
+        "end": 5630595864,
+        "sha256": "ea56dc6bdbfc2418da9de2843af2c166ca76bd494287df7c8b5a57f7cfa25d4b",
+        "raw_md5": "c08295130c9b8e3bd8a6c2d9b347da07",
+        "zenodo_crc32": "422e9a9c",
+        "compressed_bytes": 14239361,
+        "local_header_sha256": "5d0c4f9757f71621ec5fb4810f4c2fee6c9aee429ce9d9cc64c328010ab5afeb",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 14239141,
+        "raw_sha256": "38c6781cb1fffa34154489c78f3236db42ac53c5a2cbc6932426fa1f219ad268",
+        "gcs_generation": "1686259679789692",
+        "download_s": 114.47,
+        "elapsed_s": 116.52
+      }
+    },
+    {
+      "first_byte": 5630595864,
+      "end_exclusive": 5643955410,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_624_S02_20220323_081900.flac",
+        "offset": 5630595864,
+        "end": 5643955410,
+        "sha256": "d7f00a86764a2bb95f61909785ae2311c8237c9fa4199de4067f91fc4ca7b648",
+        "raw_md5": "8b31a519399fb02dd6b7ea9b99e0d2fe",
+        "zenodo_crc32": "193530dc",
+        "compressed_bytes": 13359456,
+        "local_header_sha256": "02e2e2f4cc83b101a30cfefed530e68868159ad454e866e5815d2d8596eef2e8",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 13360376,
+        "raw_sha256": "a304e7c9ec2756e65d82943f666a369902dc9f337219560eccfe07561f995cb2",
+        "gcs_generation": "1686259677226429",
+        "download_s": 69.92,
+        "elapsed_s": 72.35
+      }
+    },
+    {
+      "first_byte": 5643955410,
+      "end_exclusive": 5656563903,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_625_S02_20220323_083000.flac",
+        "offset": 5643955410,
+        "end": 5656563903,
+        "sha256": "2925b07b403cd07f74dee66720cfa1412c0eedccd2adba596b96daf3fce3c58b",
+        "raw_md5": "09705d6475d8f95a0b96f841156171ba",
+        "zenodo_crc32": "2d2f908b",
+        "compressed_bytes": 12608403,
+        "local_header_sha256": "0be013e776faa1543653d1af7cc6694868f3ab1ac1d77694827b596de8406f8b",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 12613401,
+        "raw_sha256": "34c91d0e81e457bc88b992c6cd5e9c3ce93d7e81d224f60b4d2da2cffb622031",
+        "gcs_generation": "1686259681109133",
+        "download_s": 125.07,
+        "elapsed_s": 127.8
+      }
+    },
+    {
+      "first_byte": 5656563903,
+      "end_exclusive": 5671790131,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_626_S02_20220323_094800.flac",
+        "offset": 5656563903,
+        "end": 5671790131,
+        "sha256": "172aa7291fdd633db1909fc066c24bb9b5bf402cce97f41856864941fd578a75",
+        "raw_md5": "a63fb398653e948aed9c782faf23b447",
+        "zenodo_crc32": "970d2fac",
+        "compressed_bytes": 15226138,
+        "local_header_sha256": "c1d18d7772eb3bce337e9ffd65aa790e4dde206d18f1fc570e7fca8c54cbceaf",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 15223818,
+        "raw_sha256": "521c12a129d54469017f949fa1e3c33dec70d121df110d637edca42f71c1b0b5",
+        "gcs_generation": "1686259680817219",
+        "download_s": 164.84,
+        "elapsed_s": 166.99
+      }
+    },
+    {
+      "first_byte": 5671790131,
+      "end_exclusive": 5686267485,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_627_S02_20220323_100400.flac",
+        "offset": 5671790131,
+        "end": 5686267485,
+        "sha256": "ccf88f98da6e8be8dd8cdaf0216118e20fe9bebb3f12bad19837fa37e41cebd6",
+        "raw_md5": "218cbf0eb359873cd0493e6e713dcb98",
+        "zenodo_crc32": "133101f5",
+        "compressed_bytes": 14477264,
+        "local_header_sha256": "b37f64ce29e2546fe58f93fd6b6e6b83c4f12596177a4b1348528d9e97537282",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 14475093,
+        "raw_sha256": "b092409fdb9272a6a927f72f7b5faeffad894cceb660d8aa934162a98e23b840",
+        "gcs_generation": "1686259677494555",
+        "download_s": 128.39,
+        "elapsed_s": 132.08
+      }
+    },
+    {
+      "first_byte": 5686267485,
+      "end_exclusive": 5698799342,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_628_S02_20220323_104600.flac",
+        "offset": 5686267485,
+        "end": 5698799342,
+        "sha256": "74a0816d7e804910c992f08daaf2e3940b69301ff59fc5cb5fa501a1c36b0d46",
+        "raw_md5": "66e0de7133160c68ef7f98799551ab9d",
+        "zenodo_crc32": "6bf9370f",
+        "compressed_bytes": 12531767,
+        "local_header_sha256": "bcd9c201c8b9da43dcf09dca0d46338f58a6a385e9fba893656b5c0a31915fbb",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 12537664,
+        "raw_sha256": "9d07886dab05b28bc6d7d1eb8b9126cf567b1e0680064f5d3cc3bc881964bb4e",
+        "gcs_generation": "1686259676943095",
+        "download_s": 208.54,
+        "elapsed_s": 210.69
+      }
+    },
+    {
+      "first_byte": 5698799342,
+      "end_exclusive": 5711942533,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_629_S02_20220323_105000.flac",
+        "offset": 5698799342,
+        "end": 5711942533,
+        "sha256": "68d6a76e83fcac95b8221a63c7e6a2b04bac5a3394732c33b3800f55daf2d189",
+        "raw_md5": "2b384422a1f45256143127d66fb53e0d",
+        "zenodo_crc32": "24aa1b02",
+        "compressed_bytes": 13143101,
+        "local_header_sha256": "46db888089c6823ff10e68ff4de1579783a7da99f38372e35bbe6e7d82a4d186",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 13142342,
+        "raw_sha256": "fb2b974458e923e885eefdf85338ec5fbd5c5bdd36749f37e3729b64f1051f9c",
+        "gcs_generation": "1686259677801417",
+        "download_s": 179.22,
+        "elapsed_s": 183.49
+      }
+    },
+    {
+      "first_byte": 5711942533,
+      "end_exclusive": 5725627222,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_630_S02_20220324_093000.flac",
+        "offset": 5711942533,
+        "end": 5725627222,
+        "sha256": "e29ec65aaffb1b3a7307fe605db83333208f302c85274689c84826471dbd7864",
+        "raw_md5": "cdeb652e742e90d299ed20a808c3b629",
+        "zenodo_crc32": "cff843f2",
+        "compressed_bytes": 13684599,
+        "local_header_sha256": "d3afe2a78bccb16aa81cfc4cd955e88e2ec64c8306aeead01c2863607d31b860",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 13683727,
+        "raw_sha256": "163b8770277e8d0db61f9876441412fe27f214a114b14aacc1a0aefcc41fdbc9",
+        "gcs_generation": "1686259680460480",
+        "download_s": 230.22,
+        "elapsed_s": 234.43
+      }
+    },
+    {
+      "first_byte": 5725627222,
+      "end_exclusive": 5735543035,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_631_S02_20220423_070500.flac",
+        "offset": 5725627222,
+        "end": 5735543035,
+        "sha256": "6e47b4ba0f8f0d568a2e504828fea53a6480e8add02a16223dc65178e4849c10",
+        "raw_md5": "9458b914325f7164d0f20a32b9d3763a",
+        "zenodo_crc32": "3a42d606",
+        "compressed_bytes": 9915723,
+        "local_header_sha256": "cf5148e6f6ba5e146a24f866b13b35bc124e41fdf55a4dc79aae2e415303fb5b",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9914208,
+        "raw_sha256": "7193b772bf7f2a16139698547919522b580fe7ae8a631a3448f9e76ab04b9f75",
+        "gcs_generation": "1686259677786768",
+        "download_s": 152.74,
+        "elapsed_s": 154.93
+      }
+    },
+    {
+      "first_byte": 5735543035,
+      "end_exclusive": 5744670032,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_632_S02_20220425_053500.flac",
+        "offset": 5735543035,
+        "end": 5744670032,
+        "sha256": "58cbc7c17829b890c582bc71916670339911a8b50e7cf9f86404c99095019f07",
+        "raw_md5": "98ebf265e86430cd9d1ea5df0aff9621",
+        "zenodo_crc32": "8ebe2cf2",
+        "compressed_bytes": 9126907,
+        "local_header_sha256": "3937564387d7ff5174d3862a62b693deabbb5b58491a40fcf29e89c803b1e4b8",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9125635,
+        "raw_sha256": "cea452cfb1c3b5c64761c1ba97ede6afd5044e7d9d944e90da05c7f6733cfaeb",
+        "gcs_generation": "1686259678880146",
+        "download_s": 159.76,
+        "elapsed_s": 161.64
+      }
+    },
+    {
+      "first_byte": 5744670032,
+      "end_exclusive": 5753719702,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_633_S02_20220425_093500.flac",
+        "offset": 5744670032,
+        "end": 5753719702,
+        "sha256": "6b09092f5f818dd566f79943a6c6157e5f52c0befc442dbd2a5c23e938c0b23d",
+        "raw_md5": "6c0c60bc92a1cb7cc60130bde7e779ac",
+        "zenodo_crc32": "3fc70984",
+        "compressed_bytes": 9049580,
+        "local_header_sha256": "d602531ce996814fd47ae6895c7e4da9a8dace224150d8022efe8dcba61d9172",
+        "verified_overlap_bytes": 0,
+        "uncompressed_bytes": 9055119,
+        "raw_sha256": "c35114ab333b83b6391db8da51e4a6a327c87d9ab05ac05b0080b53794e1e3f6",
+        "gcs_generation": "1686259679273157",
+        "download_s": 78.94,
+        "elapsed_s": 80.76
+      }
+    },
+    {
+      "first_byte": 5753719702,
+      "end_exclusive": 5762748704,
+      "file_offset": 0,
+      "source": {
+        "member": "UHH_634_S02_20220427_061500.flac",
+        "offset": 5753719702,
+        "end": 5762748704,
+        "sha256": "fc67d150a408c0a5ab0fa7a71943a0f2afcac3c8817ed764a7547986b2b3dcd0",
+        "raw_md5": "abe6fea93a3503c9bddb783c03276a95",
+        "zenodo_crc32": "f9a9ccfd",
+        "compressed_bytes": 9028912,
+        "local_header_sha256": "402d43866bffc69494e9cadef9b668ed3a53d6057da443c4309ad4a7ffcb54c5",
+        "verified_overlap_bytes": 8163616,
+        "uncompressed_bytes": 9027907,
+        "raw_sha256": "f6d252f2b391ee9a8fadffd379ffeff096eee14336a8ddbd7a060cb399589d2d",
+        "gcs_generation": "1686259681290528",
+        "download_s": 59.71,
+        "elapsed_s": 64.06
+      }
+    },
+    {
+      "first_byte": 5762748704,
+      "end_exclusive": 5770895017,
+      "file_offset": 5762748704,
+      "source": "Zenodo 7078499 v1 verified HTTP range"
+    }
+  ]
+}

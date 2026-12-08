@@ -1,0 +1,77 @@
+{
+  "features_and_index": {
+    "shape": [
+      18070,
+      32
+    ],
+    "dtype": "float32",
+    "unique_feature_vectors": 18070,
+    "midnight_crossing_windows": 0,
+    "recordings_crossing_3h_bin": 0,
+    "independent_raw_audio_recordings_checked": 16,
+    "independent_raw_audio_windows_checked": 467,
+    "max_abs_feature_diff": 4.76837158203125e-07
+  },
+  "selection_and_scoring": {
+    "recomputation_wall_seconds": 24.25,
+    "scenarios_verified": 62,
+    "literal_full_window_ids_verified": 361400,
+    "random_stratum_permutations_replayed": 80600,
+    "farthest_steps_replayed": 221816,
+    "min_farthest_tie_margin": 1.4415499627329353e-09,
+    "species_estimates_recomputed": 1674000,
+    "max_abs_estimate_diff": 2.7755575615628914e-16,
+    "max_abs_mae_diff": 1.6479873021779667e-17,
+    "max_abs_contrast_diff": 1.1102230246251565e-16,
+    "max_abs_species_stat_diff": 1.7763568394002505e-15,
+    "max_abs_group_summary_diff": 4.440892098500626e-16,
+    "zero_reference_rows_verified": 8330,
+    "archive_level_zero_species_on_deletion": [
+      [
+        "drop_S01_2016-11-21",
+        "blkfra"
+      ],
+      [
+        "drop_S01_2017-03-03",
+        "palila"
+      ],
+      [
+        "drop_S02_2021-03-26",
+        "hawgoo"
+      ]
+    ],
+    "full_archive_summary": {
+      "random_species": 23.35,
+      "farthest_species": 23.34,
+      "species_delta": -0.01,
+      "random_MAE_pp": 0.241743174735724,
+      "farthest_MAE_pp": 1.0823213810803005,
+      "MAE_delta_pp": 0.8405782063445768,
+      "farthest_worse_mae_seeds": 100
+    },
+    "case_study_species": "ercfra",
+    "lodo_species_delta_range": {
+      "min": [
+        "drop_S01_2017-03-03",
+        -0.6
+      ],
+      "max": [
+        "drop_S02_2021-03-27",
+        0.7
+      ]
+    },
+    "lodo_mae_delta_pp_range": {
+      "min": [
+        "drop_S01_2016-11-26",
+        0.768311
+      ],
+      "max": [
+        "drop_S01_2017-03-03",
+        0.944561
+      ],
+      "all_61_blocks_positive": true,
+      "all_6100_paired_draws_positive": true
+    }
+  },
+  "features_and_selection_materialized_before_reference_access": true
+}

@@ -1,0 +1,39 @@
+cff-version: "1.2.0"
+type: software
+title: "Bird-species discovery and occurrence estimation under a fixed listening budget"
+message: "Cite this software release together with the source dataset."
+authors:
+  - name: "Ecoacoustic Budget Sampling contributors"
+version: "1.0.1"
+date-released: "2026-12-08"
+repository-code: "https://github.com/chenyl-cloud/ecoacoustic-budget-sampling"
+url: "https://github.com/chenyl-cloud/ecoacoustic-budget-sampling/releases/tag/v1.0.1"
+license: MIT
+keywords:
+  - ecoacoustics
+  - stratified sampling
+  - species discovery
+  - occurrence proportion
+  - reproducible research
+references:
+  - type: data
+    title: "A collection of fully-annotated soundscape recordings from the Island of Hawai'i"
+    authors:
+      - family-names: "Navine"
+        given-names: "Amanda"
+      - family-names: "Kahl"
+        given-names: "Stefan"
+      - family-names: "Tanimoto-Johnson"
+        given-names: "Ann"
+      - family-names: "Klinck"
+        given-names: "Holger"
+      - family-names: "Hart"
+        given-names: "Patrick"
+    year: 2022
+    version: "1"
+    doi: "10.5281/zenodo.7078499"
+    url: "https://doi.org/10.5281/zenodo.7078499"
+    license: "CC-BY-4.0"
+contact:
+  - name: "chenyl-cloud"
+    website: "https://github.com/chenyl-cloud"

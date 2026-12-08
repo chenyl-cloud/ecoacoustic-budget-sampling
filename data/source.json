@@ -1,0 +1,51 @@
+{
+  "doi": "10.5281/zenodo.7078499",
+  "version": "1",
+  "title": "A collection of fully-annotated soundscape recordings from the Island of Hawai'i",
+  "year": 2022,
+  "license": "CC-BY-4.0",
+  "creators": [
+    "Amanda Navine",
+    "Stefan Kahl",
+    "Ann Tanimoto-Johnson",
+    "Holger Klinck",
+    "Patrick Hart"
+  ],
+  "files": [
+    {
+      "filename": "annotations.csv",
+      "size": 3625884,
+      "md5": "03b5550b6788734c5fe9728a1abc0ca2",
+      "sha256": "5ee7ea3d6651265e9468e5e90694331d4da04775a8f34be170b3c82328154a04",
+      "url": "https://zenodo.org/api/records/7078499/files/annotations.csv/content"
+    },
+    {
+      "filename": "species.csv",
+      "size": 1156,
+      "md5": "5c21df6024c41556cd334ed3d9efdf42",
+      "sha256": "030db2f9bf476544e576a640f6cdda9875597a34935c44887d8e7347496b7484",
+      "url": "https://zenodo.org/api/records/7078499/files/species.csv/content"
+    },
+    {
+      "filename": "recording_location.csv",
+      "size": 516,
+      "md5": "7d6db82888c3faff3a40efa03f91ffda",
+      "sha256": "4000198f37742562d0fbe22208266f8758f6c77dc149789ca893079e7f93e5f2",
+      "url": "https://zenodo.org/api/records/7078499/files/recording_location.csv/content"
+    },
+    {
+      "filename": "description.pdf",
+      "size": 149883,
+      "md5": "b8eff939d23788b123bb85600b682842",
+      "sha256": "6e7f286ea7ec0c0ef5d6fc791f19e380fff7af5d4ce086fe0bbcab35ff274ea7",
+      "url": "https://zenodo.org/api/records/7078499/files/description.pdf/content"
+    },
+    {
+      "filename": "soundscape_data.zip",
+      "size": 5770895017,
+      "md5": "79cec7baf06770acf0ac0d519de070ca",
+      "sha256": "2ed37c3893c180ec8dacbdc4009e452b48abfc00f5897bc6bb0b28f27f00cc78",
+      "url": "https://zenodo.org/api/records/7078499/files/soundscape_data.zip/content"
+    }
+  ]
+}

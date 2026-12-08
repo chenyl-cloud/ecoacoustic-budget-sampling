@@ -1,0 +1,27 @@
+{
+  "release": "10.5281/zenodo.7078499",
+  "archive": "soundscape_data.zip",
+  "archive_md5": "79cec7baf06770acf0ac0d519de070ca",
+  "decoder": "flac 1.3.3",
+  "timezone": "HST (UTC-10), from release filenames",
+  "recordings": 635,
+  "sites": 4,
+  "sample_rate_hz": 32000,
+  "full_windows": 18070,
+  "duplicate_qc": {
+    "site_local_timestamp": {
+      "groups": 6,
+      "recordings": 12
+    },
+    "identical_pcm": {
+      "groups": 0,
+      "recordings": 0
+    }
+  },
+  "budget_windows": 1807,
+  "budget_seconds": 18070,
+  "budget_fraction": 0.1,
+  "missing_streaminfo_md5": 0,
+  "source_md5_mismatches_crosschecked": 77,
+  "unknown_header_frames": 0
+}

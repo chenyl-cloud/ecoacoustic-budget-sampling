@@ -1,0 +1,17 @@
+{
+  "populations": 62,
+  "site_days": 61,
+  "paired_draws": 6200,
+  "method_draws": 12400,
+  "selected_id_appearances": 22042600,
+  "species_estimates_recomputed": 1674000,
+  "maximum_absolute_recomputation_difference": 1.2212453270876722e-14,
+  "tolerance": 5e-13,
+  "paired_contrasts_recomputed": 310,
+  "species_summary_rows_checked": 16740,
+  "random_stratum_permutations_replayed": 80600,
+  "farthest_steps_coordinate_replayed": 5173,
+  "farthest_replay_coverage": "all strata, first & last seed full path in full archive; first seed up to first three positions in each deletion",
+  "zero_reference_rows": 8330,
+  "implementation_checks": "passed"
+}

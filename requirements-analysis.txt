@@ -1,0 +1,4 @@
+# Versions used for the archived numerical analysis (Python 3.11).
+av==18.1.0
+numpy==2.4.6
+scipy==1.17.1

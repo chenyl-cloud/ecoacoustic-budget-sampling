@@ -1,0 +1,17 @@
+{
+  "shape": [
+    18070,
+    32
+  ],
+  "dtype": "float32",
+  "verified_pcm_recordings": 635,
+  "audio_zip_sha256": "2ed37c3893c180ec8dacbdc4009e452b48abfc00f5897bc6bb0b28f27f00cc78",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "pyav": "18.1.0",
+  "libavcodec": [
+    62,
+    28,
+    102
+  ]
+}
